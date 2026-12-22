@@ -59,6 +59,44 @@ const hobbies = [
       es: 'Empecé con la fotografía hacia octubre de 2024.',
       zh: '大约从 2024 年 10 月开始摄影。',
     },
+    // What is in the bag. `size` is in millimetres and only for the drawing:
+    // width, height and viewfinder of a camera, diameter and length of a lens,
+    // and a number for the barrel if it fits.
+    // Each lens can be tried in the world, at `mm`, on a `sensor` this wide.
+    gear: [
+      {
+        name: 'Sony α7R V',
+        drawing: 'camera',
+        size: [131, 97, true],
+        sensor: 36,
+        text: { en: 'Full frame, with three prime lenses.', es: 'Formato completo, con tres objetivos fijos.', zh: '全画幅，配三支定焦镜头。' },
+        lenses: [
+          { name: 'Viltrox 16mm f/1.8', mm: 16, size: [85, 103, '16'] },
+          { name: 'Viltrox 50mm f/1.4 Pro', mm: 50, size: [85, 111, '50'] },
+          { name: 'Meike 85mm f/1.4', mm: 85, size: [87, 114, '85'] },
+        ],
+      },
+      {
+        name: 'Nikon Z30',
+        drawing: 'camera',
+        size: [128, 74, false],
+        sensor: 23.5,
+        text: { en: 'APS-C, with four Nikkor lenses.', es: 'APS-C, con cuatro objetivos Nikkor.', zh: 'APS-C 画幅，配四支尼克尔镜头。' },
+        lenses: [
+          { name: '16–50mm', mm: 16, size: [70, 32] },
+          { name: '24mm f/1.7', mm: 24, size: [70, 40] },
+          { name: '40mm f/2', mm: 40, size: [70, 46] },
+          { name: '18–140mm', mm: 140, size: [73, 90, '140'] },
+        ],
+      },
+      {
+        name: 'Godox TT685II S',
+        drawing: 'flash',
+        size: [],
+        text: { en: 'A flash for the Sony. There is a tripod too.', es: 'Un flash para la Sony. También hay un trípode.', zh: '索尼用的闪光灯，另外还有一个三脚架。' },
+        brief: { en: 'Flash, and a tripod', es: 'Flash, y un trípode', zh: '闪光灯，还有三脚架' },
+      },
+    ],
   },
 ];
 

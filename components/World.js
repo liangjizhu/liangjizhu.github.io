@@ -1,13 +1,17 @@
 import Link from 'next/link';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useHome, useLanguage } from '../lib/i18n';
+import { develop } from '../lib/world/lens';
 import { describe } from '../lib/world/things';
 import Facts from './Facts';
+import Gear, { lensesOf, Viewfinder } from './Gear';
 import Ladder from './Ladder';
+import hobbies from '../content/hobbies';
 import words from '../content/world';
 import site from '../content/site';
 
 const STORE = 'ljz.found';
+const [WIDEST] = lensesOf(hobbies.flatMap((h) => h.gear || []));
 const KEYS = {
   ArrowLeft: 'left',
   KeyA: 'left',
@@ -78,6 +82,9 @@ export default function World({ posts, writeups, jobs, photos }) {
   const [count, setCount] = useState(0);
   const [all, setAll] = useState(0);
   const [opened, setOpened] = useState(null);
+  const [shot, setShot] = useState(null);
+  const [lens, setLens] = useState(WIDEST);
+  const [flash, setFlash] = useState(false);
   say.current = w;
 
   const info = useCallback(
@@ -197,6 +204,7 @@ export default function World({ posts, writeups, jobs, photos }) {
 
   useEffect(() => {
     if (!opened || dialog.current.open) return;
+    setShot(opened === 'camera' ? engine.current.shot() : null);
     dialog.current.showModal();
     dialog.current.scrollTop = 0; // the first button takes the focus, and may be far down
   }, [opened]);
@@ -215,10 +223,12 @@ export default function World({ posts, writeups, jobs, photos }) {
   };
   const photo = async () => {
     if (dialog.current.open) dialog.current.close();
-    const blob = await engine.current.photo();
+    const print = document.createElement('canvas');
+    develop(engine.current.shot(), lens, flash, print);
+    const blob = await new Promise((done) => print.toBlob(done, 'image/png'));
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `liangjizhu-${city}.png`;
+    a.download = `liangjizhu-${city}-${lens.mm}mm.png`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   };
@@ -303,14 +313,15 @@ export default function World({ posts, writeups, jobs, photos }) {
 
       <dialog
         ref={dialog}
-        className="card"
+        className={panel && panel.gear ? 'card is-wide' : 'card'}
         aria-labelledby="card-title"
         onClose={closed}
         onClick={(e) => e.target === dialog.current && dialog.current.close()}
       >
         {panel && panel.picture && <Ladder tier={panel.picture.tier} />}
         {panel && (
-          <div className="card-in">
+          <div className={panel.gear ? 'card-in card-bag' : 'card-in'}>
+            {panel.gear && <Viewfinder shot={shot} lens={lens} flash={flash} />}
             <h2 id="card-title">{panel.title}</h2>
             {panel.note && <p className="card-note">{panel.note}</p>}
             {panel.images && (
@@ -324,14 +335,17 @@ export default function World({ posts, writeups, jobs, photos }) {
               <p key={p}>{p}</p>
             ))}
             {panel.facts && <Facts list={panel.facts} />}
+            {panel.gear && (
+              <Gear list={panel.gear} words={w} lens={lens} onLens={setLens} flash={flash} onFlash={setFlash} />
+            )}
             <p className="actions">
-              {panel.camera && (
+              {panel.gear && (
                 <button type="button" className="btn" onClick={photo}>
                   {w.photo}
                 </button>
               )}
               {panel.links.map((l, i) => {
-                const quiet = i > 0 || panel.camera ? 'btn btn-quiet' : 'btn';
+                const quiet = i > 0 || panel.gear ? 'btn btn-quiet' : 'btn';
                 return isLocal(l.href) ? (
                   <Link key={l.href} href={l.href} className={quiet}>
                     {l.label}

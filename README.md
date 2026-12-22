@@ -40,7 +40,7 @@ The result lands in `./out`.
 ├── content/              Site data — the only place you usually need to edit
 │   ├── site.js           Profile, socials, CV files, about-page content
 │   ├── projects.js       Projects list (per-locale titles & summaries)
-│   ├── hobbies.js        Hobbies, for the about page and the world
+│   ├── hobbies.js        Hobbies, game rank and photo gear, for the about page and the world
 │   ├── translations.js   UI strings for EN / ES / ZH
 │   ├── home.js           Wording of the home, project and photo pages
 │   ├── world.js          Wording of the world

@@ -9,6 +9,8 @@ import { useHome, useLanguage, pickLocalized } from '../lib/i18n';
 import hobbies from '../content/hobbies';
 import site from '../content/site';
 
+// A camera with its lenses, in two short lines.
+const kit = ({ name, brief, lenses }) => ({ label: name, value: brief || lenses.map((l) => l.name).join(', ') });
 const suffix = { en: 'En', es: 'Es', zh: 'Zh' };
 
 export async function getStaticProps() {
@@ -50,6 +52,7 @@ export default function AboutPage({ photos }) {
               <h3>{pickLocalized(h.title, locale)}</h3>
               <p>{pickLocalized(h.text, locale)}</p>
               {h.facts && <Facts list={h.facts} brief />}
+              {h.gear && <Facts list={h.gear.map(kit)} brief />}
               {h.id === 'camera' && photos > 0 && <Link href="/photos">{home.photos}</Link>}
             </li>
           ))}
