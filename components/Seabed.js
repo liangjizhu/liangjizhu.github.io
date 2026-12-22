@@ -28,6 +28,7 @@ export default function Seabed() {
           sonar: sonar.current,
           getMurk: () => murk.current,
           onReading: setReading,
+          onLost: () => setLive(false), // back to the still picture
         })
           .then((s) => {
             if (!s) return;
