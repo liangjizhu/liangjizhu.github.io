@@ -1,11 +1,8 @@
 // The top of every page except the home page. `picture` is one of
-// "peak", "fjord", "drone", "road", "seabed", or nothing.
-const wide = { road: '/scene/road.webp', seabed: '/scene/seabed.webp' };
-
+// "peak", "fjord", "drone", or nothing.
 export default function PageHead({ title, text, picture, narrow, children }) {
   return (
     <header className={`head${picture ? ` head-${picture}` : ''}`}>
-      {wide[picture] && <img className="head-wide" src={wide[picture]} alt="" />}
       {(picture === 'peak' || picture === 'fjord') && (
         <div className="head-land" aria-hidden="true">
           <img src={`/scene/${picture}.webp`} alt="" />

@@ -3,11 +3,13 @@
   "version": "2.0.0",
   "description": "Liang Ji Zhu — trilingual personal blog",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "npm run build:photos && next dev",
+    "build": "npm run build:photos && next build",
     "start": "next start",
     "lint": "next lint",
-    "export": "rm -rf .next out && next build"
+    "export": "rm -rf .next out && npm run build",
+    "photos": "node scripts/clean-photos.mjs",
+    "build:photos": "node scripts/build-photos.mjs"
   },
   "repository": {
     "type": "git",
@@ -36,5 +38,9 @@
     "react-markdown": "9.0.1",
     "rehype-raw": "7.0.0",
     "remark-gfm": "4.0.0"
+  },
+  "devDependencies": {
+    "exif-reader": "^2.0.3",
+    "sharp": "^0.34.5"
   }
 }

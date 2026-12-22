@@ -1,13 +1,20 @@
+import Link from 'next/link';
 import Layout from '../components/Layout';
 import PageHead from '../components/PageHead';
 import PlacesMap from '../components/PlacesMap';
 import Timeline from '../components/Timeline';
+import { getPlaces } from '../lib/photos';
 import { useHome, useLanguage, pickLocalized } from '../lib/i18n';
+import hobbies from '../content/hobbies';
 import site from '../content/site';
 
 const suffix = { en: 'En', es: 'Es', zh: 'Zh' };
 
-export default function AboutPage() {
+export async function getStaticProps() {
+  return { props: { photos: getPlaces().length } };
+}
+
+export default function AboutPage({ photos }) {
   const { locale, t } = useLanguage();
   const home = useHome();
   const s = suffix[locale] || 'En';
@@ -32,6 +39,19 @@ export default function AboutPage() {
       <section className="wrap band">
         <h2>{t('about.timelineHeading')}</h2>
         <Timeline />
+      </section>
+
+      <section className="wrap band">
+        <h2>{home.hobbiesTitle}</h2>
+        <ul className="hobbies">
+          {hobbies.map((h) => (
+            <li key={h.id}>
+              <h3>{pickLocalized(h.title, locale)}</h3>
+              <p>{pickLocalized(h.text, locale)}</p>
+              {h.id === 'camera' && photos > 0 && <Link href="/photos">{home.photos}</Link>}
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="wrap band">

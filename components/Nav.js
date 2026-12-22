@@ -18,6 +18,9 @@ export default function Nav({ children }) {
   const home = useHome();
   const router = useRouter();
   const [open, setOpen] = useState(false);
+  const items = links.map((l) => ({ href: l.href, label: t(l.tKey) }));
+  // Set in next.config.js: the photos get a link once there are any.
+  if (process.env.HAS_PHOTOS) items.splice(2, 0, { href: '/photos', label: home.photos });
 
   useEffect(() => {
     if (!open) return undefined;
@@ -35,14 +38,14 @@ export default function Nav({ children }) {
         </Link>
         {children}
         <nav id="site-links" className="links">
-          {links.map((link) => (
+          {items.map((link) => (
             <Link
               key={link.href}
               href={link.href}
               onClick={() => setOpen(false)}
               aria-current={router.pathname.startsWith(link.href) ? 'page' : undefined}
             >
-              {t(link.tKey)}
+              {link.label}
             </Link>
           ))}
         </nav>

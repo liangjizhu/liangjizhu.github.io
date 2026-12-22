@@ -1,14 +1,13 @@
-import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import { useHome, useLanguage } from '../lib/i18n';
 import { startRoad } from '../lib/roadScene';
 import { formatNumber } from '../lib/format';
-import site from '../content/site';
 import Slider from './Slider';
 
 const START = 0.12;
 
-export default function Road() {
+// The head of the snow pole page: a winter road read by a small live detector.
+export default function Road({ title, text }) {
   const home = useHome();
   const { locale } = useLanguage();
   const canvas = useRef(null);
@@ -53,7 +52,7 @@ export default function Road() {
   const round = (m) => (m > 1000 ? Math.round(m / 100) * 100 : m > 100 ? Math.round(m / 10) * 10 : m);
 
   return (
-    <section className="road" data-alt="990">
+    <section className="road">
       <div className={`picture${live ? ' is-live' : ''}`} role="img" aria-label={home.road.label}>
         <picture>
           <source media="(max-width: 640px)" srcSet="/scene/road-small.webp" />
@@ -63,16 +62,8 @@ export default function Road() {
         <canvas ref={overlay} />
       </div>
       <div className="wrap road-text">
-        <h1>{locale === 'zh' ? site.nameZh : site.name}</h1>
-        <p className="lead">{home.lead}</p>
-        <p className="actions">
-          <a href="#work" className="btn">
-            {home.seeWork}
-          </a>
-          <Link href="/cv" className="btn btn-quiet">
-            {home.readCv}
-          </Link>
-        </p>
+        <h1>{title}</h1>
+        <p className="lead">{text}</p>
       </div>
       {live && (
         <div className="wrap road-panel">

@@ -2,6 +2,8 @@ import Link from 'next/link';
 import Layout from '../../components/Layout';
 import PageHead from '../../components/PageHead';
 import Prose from '../../components/Prose';
+import Road from '../../components/Road';
+import Seabed from '../../components/Seabed';
 import projects from '../../content/projects';
 import { getWriteup, getWriteupIds } from '../../lib/writeups';
 import { pickLocalized, useHome, useLanguage } from '../../lib/i18n';
@@ -16,23 +18,44 @@ export async function getStaticProps({ params }) {
   return { props: { writeup: getWriteup(params.slug), next: next === params.slug ? null : next } };
 }
 
-// The picture at the top, and whether the project lives above or below the water.
-const looks = {
-  'snow-pole': { ground: 'snow', picture: 'road' },
-  'vortex-simulator': { ground: 'deep', picture: 'seabed' },
+// Two projects open with a live scene. A new write-up gets the plain head.
+const Heads = {
+  'snow-pole': function PoleHead({ title, text }) {
+    const home = useHome();
+    return (
+      <>
+        <Road title={title} text={text} />
+        <div className="wrap demo-note">
+          <p className="aside">{home.road.about}</p>
+        </div>
+      </>
+    );
+  },
+  'vortex-simulator': function DroneHead({ title, text }) {
+    const home = useHome();
+    return (
+      <>
+        <PageHead title={title} text={text} />
+        <Seabed />
+        <div className="wrap demo-note">
+          <p className="aside">{home.sea.about}</p>
+        </div>
+      </>
+    );
+  },
 };
 
 export default function ProjectPage({ writeup, next }) {
   const { locale, t } = useLanguage();
   const home = useHome();
   const doc = pickLocalized(writeup.bodies, locale);
-  const look = looks[writeup.id] || { ground: 'deep', picture: 'drone' };
+  const Head = Heads[writeup.id] || PageHead;
   const nextProject = next && projects.find((p) => p.id === next);
 
   return (
-    <Layout title={doc.title} description={doc.lead} ground={look.ground}>
+    <Layout title={doc.title} description={doc.lead} ground={writeup.id === 'snow-pole' ? 'snow' : 'deep'}>
       <article>
-        <PageHead title={doc.title} text={doc.lead} picture={look.picture} />
+        <Head title={doc.title} text={doc.lead} />
         <div className="wrap doc">
           <dl className="facts">
             {doc.role && (

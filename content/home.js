@@ -19,7 +19,7 @@ const home = {
       storm: 'Whiteout',
       found: (n, all) => `${n} of ${all} poles found`,
       sight: (m) => `Visibility ${m} m`,
-      about: 'The boxes above are real. A small detector written for this page reads the picture as you watch, and loses the poles when the snow does. The project itself is a different thing: YOLOv8 and RF-DETR models trained on road images from Trøndelag.',
+      about: 'The boxes in this picture are real. A small detector written for this page reads the picture as you watch, and loses the poles when the snow does. The project itself is a different thing: YOLOv8 and RF-DETR models trained on road images from Trøndelag.',
       scores: 'Score on the hidden road camera test set, mAP@50:95',
       bars: [
         { name: 'RF-DETR-B', value: 72.64 },
@@ -57,9 +57,20 @@ const home = {
     portrait: 'Portrait of Liang Ji Zhu',
     moreAbout: 'More about me',
 
+    hobbiesTitle: 'Outside work',
+    photos: 'Photos',
+    photosText: 'Pictures I took, sorted by place.',
+    noPhotos: 'There are no photos here yet.',
+    photoCount: (n) => (n === 1 ? '1 photo' : `${n} photos`),
+    allFrom: (place) => `All photos from ${place}`,
+    photosOf: (place) => `Photos from ${place}`,
+    photoLabel: (i, n) => `Photo ${i} of ${n}`,
+    previous: 'Previous',
+    next: 'Next',
+
     bottomTitle: 'You reached the bottom',
     bottom: 'This is as deep as the Trondheim fjord goes: 617 metres. If you came this far, write to me.',
-    colophon: 'Mountain and fjord are drawn from real elevation data: Terrain Tiles, with Norwegian data © Kartverket. World map: Natural Earth. The red comes from the surname 朱, which means vermilion.',
+    colophon: 'The mountains and the fjord are drawn from real elevation data: Terrain Tiles, with data © Kartverket, Copernicus EU-DEM and USGS. World map: Natural Earth. The red comes from the surname 朱, which means vermilion.',
 
     role: 'Role',
     period: 'Period',
@@ -83,7 +94,7 @@ const home = {
       storm: 'Ventisca',
       found: (n, all) => `${n} de ${all} balizas detectadas`,
       sight: (m) => `Visibilidad ${m} m`,
-      about: 'Los recuadros de arriba son de verdad. Un pequeño detector escrito para esta página lee la imagen mientras la miras, y pierde las balizas cuando la nieve las tapa. El proyecto en sí es otra cosa: modelos YOLOv8 y RF-DETR entrenados con imágenes de carretera de Trøndelag.',
+      about: 'Los recuadros de la imagen son de verdad. Un pequeño detector escrito para esta página lee la imagen mientras la miras, y pierde las balizas cuando la nieve las tapa. El proyecto en sí es otra cosa: modelos YOLOv8 y RF-DETR entrenados con imágenes de carretera de Trøndelag.',
       scores: 'Resultado en el test oculto de la cámara de carretera, mAP@50:95',
       bars: [
         { name: 'RF-DETR-B', value: 72.64 },
@@ -121,9 +132,20 @@ const home = {
     portrait: 'Retrato de Liang Ji Zhu',
     moreAbout: 'Más sobre mí',
 
+    hobbiesTitle: 'Fuera del trabajo',
+    photos: 'Fotos',
+    photosText: 'Fotos que he hecho, ordenadas por lugar.',
+    noPhotos: 'Todavía no hay fotos.',
+    photoCount: (n) => (n === 1 ? '1 foto' : `${n} fotos`),
+    allFrom: (place) => `Todas las fotos de ${place}`,
+    photosOf: (place) => `Fotos de ${place}`,
+    photoLabel: (i, n) => `Foto ${i} de ${n}`,
+    previous: 'Anterior',
+    next: 'Siguiente',
+
     bottomTitle: 'Has llegado al fondo',
     bottom: 'El fiordo de Trondheim no baja más: 617 metros. Si has llegado hasta aquí, escríbeme.',
-    colophon: 'La montaña y el fiordo están dibujados con datos reales de elevación: Terrain Tiles, con datos noruegos © Kartverket. Mapa del mundo: Natural Earth. El rojo viene del apellido 朱, que significa bermellón.',
+    colophon: 'Las montañas y el fiordo están dibujados con datos reales de elevación: Terrain Tiles, con datos © Kartverket, Copernicus EU-DEM y USGS. Mapa del mundo: Natural Earth. El rojo viene del apellido 朱, que significa bermellón.',
 
     role: 'Papel',
     period: 'Fechas',
@@ -147,7 +169,7 @@ const home = {
       storm: '暴风雪',
       found: (n, all) => `找到 ${n} / ${all} 根雪杆`,
       sight: (m) => `能见度 ${m} 米`,
-      about: '上面的方框是实时算出来的。一个专为本页编写的小检测器正在读取画面，雪遮住雪杆时，它也会跟丢。真正的项目则是另一回事：用特伦德拉格地区的道路图像训练 YOLOv8 和 RF-DETR 模型。',
+      about: '图中的方框是实时算出来的。一个专为本页编写的小检测器正在读取画面，雪遮住雪杆时，它也会跟丢。真正的项目则是另一回事：用特伦德拉格地区的道路图像训练 YOLOv8 和 RF-DETR 模型。',
       scores: '道路摄像头隐藏测试集得分，mAP@50:95',
       bars: [
         { name: 'RF-DETR-B', value: 72.64 },
@@ -185,9 +207,20 @@ const home = {
     portrait: '朱良继的照片',
     moreAbout: '更多关于我',
 
+    hobbiesTitle: '工作之外',
+    photos: '照片',
+    photosText: '我拍的照片，按地点整理。',
+    noPhotos: '这里还没有照片。',
+    photoCount: (n) => `${n} 张照片`,
+    allFrom: (place) => `${place}的全部照片`,
+    photosOf: (place) => `${place}的照片`,
+    photoLabel: (i, n) => `第 ${i} 张，共 ${n} 张`,
+    previous: '上一张',
+    next: '下一张',
+
     bottomTitle: '你到底了',
     bottom: '特隆赫姆峡湾最深处就在这里：617 米。既然都潜到这里了，给我写封信吧。',
-    colophon: '山与峡湾依据真实高程数据绘制：Terrain Tiles，挪威数据 © Kartverket。世界地图：Natural Earth。网站的红色取自姓氏「朱」，即朱红。',
+    colophon: '山与峡湾依据真实高程数据绘制：Terrain Tiles，数据 © Kartverket、Copernicus EU-DEM 和 USGS。世界地图：Natural Earth。网站的红色取自姓氏「朱」，即朱红。',
 
     role: '角色',
     period: '时间',
