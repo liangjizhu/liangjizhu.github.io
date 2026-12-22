@@ -3,6 +3,7 @@ import { useHome, useLanguage } from '../lib/i18n';
 import { startSeabed } from '../lib/seabedScene';
 import { formatNumber } from '../lib/format';
 import Slider from './Slider';
+import GraphicsNote from './GraphicsNote';
 
 const START = 0.14;
 
@@ -14,11 +15,18 @@ export default function Seabed() {
   const murk = useRef(START);
   const scene = useRef(null);
   const [live, setLive] = useState(false);
+  const [plain, setPlain] = useState(false); // draw without WebGL, because it stopped or was too slow
+  const [noCard, setNoCard] = useState(false); // the browser does not use the graphics card
   const [r, setReading] = useState(null);
 
   useEffect(() => {
     // Load the scene shortly before it scrolls into view.
     let gone = false;
+    const retry = () => {
+      if (gone || plain) return;
+      setLive(false);
+      setPlain(true);
+    };
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (!entry.isIntersecting) return;
@@ -26,19 +34,24 @@ export default function Seabed() {
         startSeabed({
           canvas: canvas.current,
           sonar: sonar.current,
+          plain,
           getMurk: () => murk.current,
           onReading: setReading,
-          onLost: () => setLive(false), // back to the still picture
+          onLost: retry,
         })
           .then((s) => {
             if (!s) return;
             if (gone) s.stop();
             else {
               scene.current = s;
+              setNoCard(s.plain && !plain);
               setLive(true);
             }
           })
-          .catch((err) => console.warn('The seabed scene could not start.', err));
+          .catch((err) => {
+            console.warn('The seabed scene could not start.', err);
+            retry();
+          });
       },
       { rootMargin: '900px 0px' }
     );
@@ -49,7 +62,7 @@ export default function Seabed() {
       if (scene.current) scene.current.stop();
       scene.current = null;
     };
-  }, []);
+  }, [plain]);
 
   const m = (v) => `${formatNumber(v, locale, 1)} m`;
 
@@ -57,7 +70,7 @@ export default function Seabed() {
     <div className={`seabed${live ? ' is-live' : ''}`}>
       <div className="picture">
         <img src="/scene/seabed.webp" alt="" loading="lazy" />
-        <canvas ref={canvas} tabIndex={live ? 0 : -1} role="img" aria-label={home.sea.label} />
+        <canvas key={plain ? 'plain' : 'scene'} ref={canvas} tabIndex={live ? 0 : -1} role="img" aria-label={home.sea.label} />
       </div>
       <div className="wrap seabed-hud">
         <figure className="sonar">
@@ -89,6 +102,7 @@ export default function Seabed() {
               </div>
             ))}
           </dl>
+          {noCard && <GraphicsNote />}
         </div>
         <p className="steer">
           <span className="for-mouse">{home.sea.steer}</span>

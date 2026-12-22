@@ -3,6 +3,7 @@ import { useHome, useLanguage } from '../lib/i18n';
 import { startRoad } from '../lib/roadScene';
 import { formatNumber } from '../lib/format';
 import Slider from './Slider';
+import GraphicsNote from './GraphicsNote';
 
 const START = 0.12;
 
@@ -16,6 +17,8 @@ export default function Road({ title, text }) {
   const box = useRef(home.road.box);
   const scene = useRef(null);
   const [live, setLive] = useState(false);
+  const [plain, setPlain] = useState(false); // draw without WebGL, because it stopped or was too slow
+  const [noCard, setNoCard] = useState(false); // the browser does not use the graphics card
   const [reading, setReading] = useState(null);
 
   useEffect(() => {
@@ -25,29 +28,39 @@ export default function Road({ title, text }) {
 
   useEffect(() => {
     let gone = false;
+    const retry = () => {
+      if (gone || plain) return;
+      setLive(false);
+      setPlain(true);
+    };
     startRoad({
       canvas: canvas.current,
       overlay: overlay.current,
+      plain,
       label: () => box.current,
       getWeather: () => weather.current,
       onCount: (n, all, sight) => setReading({ n, all, sight }),
-      onLost: () => setLive(false), // back to the still picture
+      onLost: retry,
     })
       .then((s) => {
         if (!s) return;
         if (gone) s.stop();
         else {
           scene.current = s;
+          setNoCard(s.plain && !plain);
           setLive(true);
         }
       })
-      .catch((err) => console.warn('The road scene could not start.', err));
+      .catch((err) => {
+        console.warn('The road scene could not start.', err);
+        retry();
+      });
     return () => {
       gone = true;
       if (scene.current) scene.current.stop();
       scene.current = null;
     };
-  }, []);
+  }, [plain]);
 
   // Two digits are enough for a distance you judge by eye.
   const round = (m) => (m > 1000 ? Math.round(m / 100) * 100 : m > 100 ? Math.round(m / 10) * 10 : m);
@@ -59,7 +72,7 @@ export default function Road({ title, text }) {
           <source media="(max-width: 640px)" srcSet="/scene/road-small.webp" />
           <img src="/scene/road.webp" alt="" />
         </picture>
-        <canvas ref={canvas} />
+        <canvas key={plain ? 'plain' : 'scene'} ref={canvas} />
         <canvas ref={overlay} />
       </div>
       <div className="wrap road-text">
@@ -84,6 +97,7 @@ export default function Road({ title, text }) {
               <strong>{reading ? home.road.found(reading.n, reading.all) : '\u00a0'}</strong>
               <span>{reading ? home.road.sight(formatNumber(round(reading.sight), locale)) : '\u00a0'}</span>
             </p>
+            {noCard && <GraphicsNote />}
           </div>
         </div>
       )}
