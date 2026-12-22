@@ -81,6 +81,23 @@ The result lands in `./out`.
 Posts do not need to exist in all three languages. Readers see posts in their
 current language, with others listed under "Also available in".
 
+## Adding a project write-up
+
+Create `content/projects/<id>/` with `en.md`, `es.md` and `zh.md`, where `<id>`
+matches an entry in `content/projects.js`. Each file starts with YAML frontmatter:
+
+```md
+---
+title: "Project name"
+lead: "One or two sentences shown at the top."
+role: "Your role"
+period: "April 2026"
+links:
+  - label: "Code"
+    href: "https://github.com/..."
+---
+```
+
 ## Editing profile content
 
 - **`content/site.js`** — name, email, socials, CV file paths, timeline,
@@ -98,6 +115,16 @@ The three CV PDFs live in `public/`:
 - `/cv2026_zh.pdf` — Simplified Chinese
 
 The `/cv` page serves the PDF that matches the current language.
+
+The PDFs are generated. Edit the text in `cv/content.js`, then run:
+
+```bash
+npm install --no-save playwright @fontsource/montserrat@5 @fontsource/noto-sans-sc@5 @fortawesome/fontawesome-free@7
+npx playwright install chromium
+node cv/build.js
+```
+
+The build stops with an error if a CV no longer fits on one page.
 
 ## Deploying
 

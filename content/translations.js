@@ -34,7 +34,7 @@ export const translations = {
         'a curious builder.',
       ],
       intro:
-        'I study Computer Science at UC3M Madrid and I\u2019m currently on Erasmus in Trondheim, Norway, working on underwater-robot simulation with Vortex NTNU. This is where I write about what I build, break, and learn.',
+        'I study Computer Science at UC3M Madrid and I spent 2025\u20132026 on Erasmus in Trondheim, Norway, working on underwater-robot simulation with Vortex NTNU. In autumn 2026 I was a software engineering intern at Omnesia Technologies. This is where I write about what I build, break, and learn.',
       ctaBlog: 'Read the blog',
       ctaProjects: 'See projects',
       location: 'Madrid \u00B7 Trondheim',
@@ -132,7 +132,7 @@ export const translations = {
         'constructor curioso.',
       ],
       intro:
-        'Estudio Ingenier\u00EDa Inform\u00E1tica en la UC3M de Madrid y ahora mismo estoy de Erasmus en Trondheim (Noruega) trabajando en simulaci\u00F3n de drones submarinos con Vortex NTNU. Aqu\u00ED escribo sobre lo que construyo, lo que rompo y lo que aprendo por el camino.',
+        'Estudio Ingenier\u00EDa Inform\u00E1tica en la UC3M de Madrid y pas\u00E9 el curso 2025\u20132026 de Erasmus en Trondheim (Noruega), trabajando en simulaci\u00F3n de drones submarinos con Vortex NTNU. En oto\u00F1o de 2026 hice pr\u00E1cticas de ingenier\u00EDa de software en Omnesia Technologies. Aqu\u00ED escribo sobre lo que construyo, lo que rompo y lo que aprendo por el camino.',
       ctaBlog: 'Leer el blog',
       ctaProjects: 'Ver proyectos',
       location: 'Madrid \u00B7 Trondheim',
@@ -230,7 +230,7 @@ export const translations = {
         '\u7231\u6298\u817E\u7684\u6784\u9020\u8005\u3002',
       ],
       intro:
-        '\u6211\u5728\u9A6C\u5FB7\u91CC\u5361\u6D1B\u65AF\u4E09\u4E16\u5927\u5B66\uFF08UC3M\uFF09\u5C31\u8BFB\u8BA1\u7B97\u673A\u4E13\u4E1A\uFF0C\u76EE\u524D\u6B63\u5728\u632A\u5A01\u7279\u9686\u8D6B\u59C6\u53C2\u52A0 Erasmus \u4EA4\u6362\u9879\u76EE\uFF0C\u4E0E Vortex NTNU \u4E00\u8D77\u505A\u6C34\u4E0B\u65E0\u4EBA\u673A\u4EFF\u771F\u3002\u8FD9\u91CC\u8BB0\u5F55\u6211\u6784\u5EFA\u3001\u7834\u574F\u548C\u5B66\u5230\u7684\u4E00\u5207\u3002',
+        '\u6211\u5728\u9A6C\u5FB7\u91CC\u5361\u6D1B\u65AF\u4E09\u4E16\u5927\u5B66\uFF08UC3M\uFF09\u5C31\u8BFB\u8BA1\u7B97\u673A\u4E13\u4E1A\uFF0C2025\u20132026 \u5B66\u5E74\u5728\u632A\u5A01\u7279\u9686\u8D6B\u59C6\u53C2\u52A0 Erasmus \u4EA4\u6362\uFF0C\u4E0E Vortex NTNU \u4E00\u8D77\u505A\u6C34\u4E0B\u65E0\u4EBA\u673A\u4EFF\u771F\u30022026 \u5E74\u79CB\u5B63\u5728 Omnesia Technologies \u62C5\u4EFB\u8F6F\u4EF6\u5DE5\u7A0B\u5B9E\u4E60\u751F\u3002\u8FD9\u91CC\u8BB0\u5F55\u6211\u6784\u5EFA\u3001\u7834\u574F\u548C\u5B66\u5230\u7684\u4E00\u5207\u3002',
       ctaBlog: '\u9605\u8BFB\u535A\u5BA2',
       ctaProjects: '\u67E5\u770B\u9879\u76EE',
       location: '\u9A6C\u5FB7\u91CC \u00B7 \u7279\u9686\u8D6B\u59C6',
