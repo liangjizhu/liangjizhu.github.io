@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Facts from '../components/Facts';
 import Layout from '../components/Layout';
 import PageHead from '../components/PageHead';
 import PlacesMap from '../components/PlacesMap';
@@ -48,6 +49,7 @@ export default function AboutPage({ photos }) {
             <li key={h.id}>
               <h3>{pickLocalized(h.title, locale)}</h3>
               <p>{pickLocalized(h.text, locale)}</p>
+              {h.facts && <Facts list={h.facts} brief />}
               {h.id === 'camera' && photos > 0 && <Link href="/photos">{home.photos}</Link>}
             </li>
           ))}

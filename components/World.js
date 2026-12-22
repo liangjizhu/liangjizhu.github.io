@@ -2,6 +2,8 @@ import Link from 'next/link';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useHome, useLanguage } from '../lib/i18n';
 import { describe } from '../lib/world/things';
+import Facts from './Facts';
+import Ladder from './Ladder';
 import words from '../content/world';
 import site from '../content/site';
 
@@ -194,7 +196,9 @@ export default function World({ posts, writeups, jobs, photos }) {
   }, []);
 
   useEffect(() => {
-    if (opened && !dialog.current.open) dialog.current.showModal();
+    if (!opened || dialog.current.open) return;
+    dialog.current.showModal();
+    dialog.current.scrollTop = 0; // the first button takes the focus, and may be far down
   }, [opened]);
 
   const closed = () => {
@@ -304,6 +308,7 @@ export default function World({ posts, writeups, jobs, photos }) {
         onClose={closed}
         onClick={(e) => e.target === dialog.current && dialog.current.close()}
       >
+        {panel && panel.picture && <Ladder tier={panel.picture.tier} />}
         {panel && (
           <div className="card-in">
             <h2 id="card-title">{panel.title}</h2>
@@ -318,6 +323,7 @@ export default function World({ posts, writeups, jobs, photos }) {
             {panel.text.map((p) => (
               <p key={p}>{p}</p>
             ))}
+            {panel.facts && <Facts list={panel.facts} />}
             <p className="actions">
               {panel.camera && (
                 <button type="button" className="btn" onClick={photo}>

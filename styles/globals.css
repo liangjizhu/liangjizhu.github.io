@@ -881,6 +881,62 @@ main {
   margin-top: 8px;
 }
 
+.ladder {
+  display: block;
+  width: 100%;
+  image-rendering: pixelated;
+}
+
+@media (max-height: 480px) {
+  .ladder {
+    display: none;
+  }
+}
+
+.tally {
+  display: grid;
+  gap: 14px;
+}
+
+.tally > div {
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.tally dt {
+  color: var(--soft);
+  font-size: 15px;
+}
+
+.tally strong,
+.tally span {
+  display: block;
+}
+
+.tally strong {
+  font-family: var(--serif);
+  font-size: clamp(19px, 2.4vw, 22px);
+  line-height: 1.35;
+}
+
+.tally span {
+  margin-top: 4px;
+}
+
+.hobbies .tally {
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.hobbies .tally > div {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.hobbies .tally strong {
+  font: 600 17px/1.4 var(--sans);
+}
+
 @media (hover: none) {
   .pads {
     display: flex;
