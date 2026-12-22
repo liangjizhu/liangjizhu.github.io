@@ -6,7 +6,7 @@ const projects = [
   {
     id: 'vortex-simulator',
     featured: true,
-    href: 'https://github.com/vortexntnu',
+    href: 'https://github.com/vortexntnu/vortex-stonefish-sim',
     repo: null,
     tags: ['ROS2', 'C++', 'Stonefish', 'Robotics'],
     title: {
@@ -23,8 +23,8 @@ const projects = [
   {
     id: 'snow-pole',
     featured: true,
-    href: 'https://github.com/liangjizhu',
-    repo: null,
+    href: 'https://github.com/liangjizhu/TDT4265_SnowPoleDetection',
+    repo: 'liangjizhu/TDT4265_SnowPoleDetection',
     tags: ['Computer Vision', 'YOLO', 'RF-DETR', 'Python'],
     title: {
       en: 'Snow pole detection',
@@ -32,9 +32,9 @@ const projects = [
       zh: '\u96EA\u6746\u68C0\u6D4B',
     },
     summary: {
-      en: 'Real-time snow pole detection for winter driving. Experiments with YOLO and RF-DETR object-detection pipelines and their trade-offs.',
-      es: 'Detecci\u00F3n de balizas de nieve en tiempo real para conducci\u00F3n invernal. Experimentos con detectores YOLO y RF-DETR y sus compromisos.',
-      zh: '\u9762\u5411\u51AC\u5B63\u9A7E\u9A76\u7684\u5B9E\u65F6\u96EA\u6746\u68C0\u6D4B\u3002\u6BD4\u8F83 YOLO \u4E0E RF-DETR \u76EE\u6807\u68C0\u6D4B\u7BA1\u9053\u7684\u4F18\u52A3\u3002',
+      en: 'Detecting roadside snow poles for winter driving. RF-DETR reached 72.64% mAP@50:95 on a hidden test set, ahead of a tuned YOLOv8 ensemble at 67.44%.',
+      es: 'Detecci\u00F3n de balizas de nieve para conducci\u00F3n invernal. RF-DETR alcanz\u00F3 un 72,64 % de mAP@50:95 en un test oculto, por delante de un conjunto de modelos YOLOv8 ajustado (67,44 %).',
+      zh: '\u9762\u5411\u51AC\u5B63\u9A7E\u9A76\u7684\u96EA\u6746\u68C0\u6D4B\u3002RF-DETR \u5728\u9690\u85CF\u6D4B\u8BD5\u96C6\u4E0A\u7684 mAP@50:95 \u8FBE\u5230 72.64%\uFF0C\u9AD8\u4E8E\u8C03\u4F18\u540E\u7684 YOLOv8 \u878D\u5408\u65B9\u6848\uFF0867.44%\uFF09\u3002',
     },
   },
   {
