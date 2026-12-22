@@ -3,9 +3,12 @@
 Personal blog of **Liang Ji Zhu** / **朱良继** — Computer Science student, robotics
 simulator engineer, trilingual wanderer between Madrid and Trondheim.
 
-Built with [Next.js](https://nextjs.org/), [Tailwind CSS](https://tailwindcss.com/) and
-[Framer Motion](https://www.framer.com/motion/). Statically exported and deployed to
-GitHub Pages.
+The home page is a small pixel art world. A character walks through Wenxi, Madrid and
+Trondheim, and the projects, posts, jobs and hobbies are places to find. Everything in
+it is also on the ordinary pages.
+
+Built with [Next.js](https://nextjs.org/), plain CSS, Canvas and WebGL. Statically
+exported and deployed to GitHub Pages.
 
 - **English** (default), **Español** and **简体中文** — fully translated UI.
 - Blog posts are per-locale Markdown files.
@@ -33,23 +36,47 @@ The result lands in `./out`.
 
 ```
 .
-├── components/           Reusable UI (Nav, Hero, PostCard, CVViewer, ...)
+├── components/           Reusable UI (Nav, World, Road, Seabed, Photos, ...)
 ├── content/              Site data — the only place you usually need to edit
 │   ├── site.js           Profile, socials, CV files, about-page content
 │   ├── projects.js       Projects list (per-locale titles & summaries)
+│   ├── hobbies.js        Hobbies, for the about page and the world
 │   ├── translations.js   UI strings for EN / ES / ZH
+│   ├── home.js           Wording of the home, project and photo pages
+│   ├── world.js          Wording of the world
+│   ├── projects/<id>/    Project write-ups
 │   └── posts/<slug>/     One folder per blog post
 │       ├── meta.json     date, tags, originalLocale
 │       ├── en.md         (optional) English version
 │       ├── es.md         (optional) Spanish version
 │       └── zh.md         (optional) Simplified Chinese version
+├── cv/                   CV text and the script that makes the PDFs
 ├── lib/
+│   ├── world/            The world: cities.js (map), art.js (sprites),
+│   │                     terrain.js (tiles and light), engine.js (movement, drawing)
+│   ├── roadScene.js      Live snow pole detector on the snow pole page
+│   ├── seabedScene.js    Drone and sonar on the simulation page
 │   ├── i18n.js           React context + useT() hook
 │   └── posts.js          Markdown post loader (runs at build time)
-├── pages/                Next.js routes (home, blog, projects, about, cv, 404)
-├── public/               Static assets: CV PDFs, avatar, favicon
-└── styles/globals.css    Tailwind + custom CSS
+├── pages/                Next.js routes
+├── photos/<place>/       Your photos, one folder per place
+├── public/               Static assets: CV PDFs, pictures, favicon
+├── scripts/              Prepares the photos for the site
+└── styles/globals.css    All styles
 ```
+
+## Adding photos
+
+Put pictures in `photos/<place>/`, run `npm run photos` to take out their location and
+other hidden data, then commit. A new folder is a new place. See
+[photos/README.md](photos/README.md) for names and captions.
+
+## Changing the world
+
+`lib/world/cities.js` describes each city: the ground line, the water, and `things`, the
+places with something to read. A place refers to its text by id, for example
+`project:snow-pole` or `post:hello-from-trondheim`. To put a new project or post in the
+world, add a line there with an `x` and a sprite from `art.js`, or `chest: true`.
 
 ## Adding a new blog post
 
@@ -114,7 +141,8 @@ The three CV PDFs live in `public/`:
 - `/cv2026_es.pdf` — Spanish
 - `/cv2026_zh.pdf` — Simplified Chinese
 
-The `/cv` page serves the PDF that matches the current language.
+The `/cv` page shows the text of `cv/content.js` and links to the PDF in the current
+language.
 
 The PDFs are generated. Edit the text in `cv/content.js`, then run:
 

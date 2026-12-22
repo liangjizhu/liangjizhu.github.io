@@ -124,7 +124,7 @@ export default function World({ posts, writeups, jobs, photos }) {
               const x = Math.max(half, Math.min(view.current.clientWidth - half, label[0]));
               sign.current.style.transform = `translate(${Math.round(x)}px, ${Math.round(Math.max(110, label[1]))}px) translate(-50%, -100%)`;
             }
-            const far = Math.hypot(away[0], away[1]);
+            const far = Math.hypot(away[0], away[1] * 3); // up and down it would run into the buttons
             if (title.current) {
               title.current.style.setProperty('--sky', `${Math.round(sky)}px`);
               title.current.style.transform = `translate(${Math.round(away[0])}px, ${Math.round(away[1])}px)`;
