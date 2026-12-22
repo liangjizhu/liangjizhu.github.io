@@ -1,91 +1,81 @@
 import Layout from '../components/Layout';
-import SectionHeading from '../components/SectionHeading';
-import LocationMap from '../components/LocationMap';
-import { useLanguage, pickLocalized } from '../lib/i18n';
+import PageHead from '../components/PageHead';
+import PlacesMap from '../components/PlacesMap';
+import Timeline from '../components/Timeline';
+import { useHome, useLanguage, pickLocalized } from '../lib/i18n';
 import site from '../content/site';
+
+const suffix = { en: 'En', es: 'Es', zh: 'Zh' };
 
 export default function AboutPage() {
   const { locale, t } = useLanguage();
-
+  const home = useHome();
+  const s = suffix[locale] || 'En';
   const story = pickLocalized(site.about.story, locale);
   const values = pickLocalized(site.about.values, locale);
 
-  const labelKey = locale === 'es' ? 'labelEs' : locale === 'zh' ? 'labelZh' : 'labelEn';
-  const levelKey = locale === 'es' ? 'levelEs' : locale === 'zh' ? 'levelZh' : 'levelEn';
-  const titleKey = locale === 'es' ? 'titleEs' : locale === 'zh' ? 'titleZh' : 'titleEn';
-  const textKey = locale === 'es' ? 'textEs' : locale === 'zh' ? 'textZh' : 'textEn';
-
   return (
-    <Layout title={t('about.title')}>
-      <section className="container-page py-10 sm:py-14">
-        <SectionHeading eyebrow="// about" title={t('about.title')} hint={t('about.subtitle')} />
-
-        <div className="grid lg:grid-cols-3 gap-6">
-          <div className="lg:col-span-2 card p-6 sm:p-8 space-y-4">
-            <h3 className="font-display text-xl text-ivory">{t('about.storyHeading')}</h3>
-            {Array.isArray(story) && story.map((p, i) => (
-              <p key={i} className="text-ivory/85 leading-relaxed">{p}</p>
+    <Layout title={t('about.title')} ground="snow">
+      <PageHead title={t('about.title')} text={t('about.subtitle')} picture="fjord" />
+      <div className="wrap who">
+        <img src="/portrait.webp" alt={home.portrait} width="900" height="1350" />
+        <div>
+          <h2>{t('about.storyHeading')}</h2>
+          <div className="story">
+            {story.map((p) => (
+              <p key={p}>{p}</p>
             ))}
           </div>
-
-          <div className="card p-6 sm:p-8">
-            <h3 className="font-display text-xl text-ivory mb-4">{t('about.languagesHeading')}</h3>
-            <ul className="space-y-3">
-              {site.about.languages.map((l) => (
-                <li key={l.code} className="flex items-center justify-between gap-3">
-                  <span className="text-ivory/90">{l[labelKey]}</span>
-                  <span className="chip">{l[levelKey]}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
         </div>
+      </div>
 
-        <div className="mt-6">
-          <LocationMap />
-        </div>
+      <section className="wrap band">
+        <h2>{t('about.timelineHeading')}</h2>
+        <Timeline />
+      </section>
 
-        <div className="mt-8 grid md:grid-cols-2 gap-4">
-          {Array.isArray(values) && values.map((v, i) => (
-            <div key={i} className="card p-5 sm:p-6">
-              <div className="text-xs font-mono text-ocean mb-2">{`0${i + 1} /`}</div>
-              <h4 className="font-display text-lg text-ivory mb-1">{v.title}</h4>
-              <p className="text-ivory/80 leading-relaxed">{v.text}</p>
-            </div>
+      <section className="wrap band">
+        <h2>{t('about.valuesHeading')}</h2>
+        <ul className="values">
+          {values.map((v) => (
+            <li key={v.title}>
+              <h3>{v.title}</h3>
+              <p>{v.text}</p>
+            </li>
           ))}
-        </div>
+        </ul>
+      </section>
 
-        <div className="mt-10">
-          <SectionHeading eyebrow="// stack" title={t('about.stackHeading')} />
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {site.about.stack.map((group) => (
-              <div key={group.group} className="card p-5">
-                <h4 className="text-sm font-mono uppercase tracking-widest text-slate-deep mb-3">
-                  {group.group}
-                </h4>
-                <div className="flex flex-wrap gap-2">
-                  {group.items.map((item) => (
-                    <span key={item} className="chip">{item}</span>
-                  ))}
-                </div>
+      <section className="wrap band split">
+        <div>
+          <h2>{t('about.stackHeading')}</h2>
+          <dl className="pairs">
+            {site.about.stack.map((g) => (
+              <div key={g.group}>
+                <dt>{g.group}</dt>
+                <dd>{g.items.join(', ')}</dd>
               </div>
             ))}
-          </div>
+          </dl>
         </div>
-
-        <div className="mt-10">
-          <SectionHeading eyebrow="// timeline" title={t('about.timelineHeading')} />
-          <ol className="relative border-l border-ink-line pl-6 space-y-6">
-            {site.about.timeline.map((item, i) => (
-              <li key={i} className="relative">
-                <span className="absolute -left-[33px] top-1 w-3 h-3 rounded-full bg-ocean shadow-[0_0_0_4px_rgba(0,168,232,0.15)]" />
-                <div className="text-xs font-mono text-ocean">{item.year}</div>
-                <div className="font-display text-lg text-ivory">{item[titleKey]}</div>
-                <p className="text-ivory/80 leading-relaxed">{item[textKey]}</p>
-              </li>
+        <div>
+          <h2>{t('about.languagesHeading')}</h2>
+          <dl className="pairs">
+            {site.about.languages.map((l) => (
+              <div key={l.code}>
+                <dt>{l[`label${s}`]}</dt>
+                <dd>{l[`level${s}`]}</dd>
+              </div>
             ))}
-          </ol>
+          </dl>
         </div>
+      </section>
+
+      <section className="deep band about-map">
+        <div className="wrap">
+          <h2>{home.placesTitle}</h2>
+        </div>
+        <PlacesMap />
       </section>
     </Layout>
   );
