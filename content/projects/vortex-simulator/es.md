@@ -2,7 +2,7 @@
 title: "Simulación de dron submarino"
 lead: "Datos de cámara sintéticos y fusión de sensores para Vortex NTNU, un equipo de estudiantes de Trondheim que construye vehículos submarinos autónomos."
 role: "Ingeniero de simulación, Vortex NTNU"
-period: "Septiembre de 2025 – marzo de 2026"
+period: "Septiembre de 2025 – febrero de 2026"
 links:
   - label: "El simulador de Vortex en GitHub"
     href: "https://github.com/vortexntnu/vortex-stonefish-sim"

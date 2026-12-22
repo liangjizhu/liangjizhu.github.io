@@ -6,6 +6,7 @@ import { describe } from '../lib/world/things';
 import Facts from './Facts';
 import Gear, { lensesOf, Viewfinder } from './Gear';
 import Ladder from './Ladder';
+import Pads from './Pads';
 import hobbies from '../content/hobbies';
 import words from '../content/world';
 import site from '../content/site';
@@ -29,38 +30,10 @@ const CODE = 'ArrowUp ArrowUp ArrowDown ArrowDown ArrowLeft ArrowRight ArrowLeft
 // These also scroll the page, so they only steer once the visitor is playing.
 const SCROLLS = ['ArrowUp', 'ArrowDown', 'Space'];
 
-const icons = {
-  left: 'M11 3 5 9l6 6',
-  right: 'm7 3 6 6-6 6',
-  jump: 'm3 11 6-6 6 6',
-  down: 'm3 7 6 6 6-6',
+// Sets a style only when it changes: this runs at every frame.
+const put = (el, name, value) => {
+  if (el.style.getPropertyValue(name) !== value) el.style.setProperty(name, value);
 };
-
-function Hold({ name, label, onHold, className = '' }) {
-  const set = (on) => (e) => {
-    e.preventDefault();
-    if (on) e.currentTarget.setPointerCapture(e.pointerId);
-    onHold(name, on);
-  };
-  return (
-    <button
-      type="button"
-      className={`pad ${className}`}
-      aria-label={label}
-      tabIndex={-1}
-      onPointerDown={set(true)}
-      onPointerUp={set(false)}
-      onPointerCancel={set(false)}
-      onLostPointerCapture={() => onHold(name, false)}
-      onContextMenu={(e) => e.preventDefault()}
-    >
-      <svg viewBox="0 0 18 18" aria-hidden="true">
-        <path d={icons[name]} />
-      </svg>
-    </button>
-  );
-}
-
 const isLocal = (href) => href.startsWith('/') && !href.endsWith('.pdf');
 
 export default function World({ posts, writeups, jobs, photos }) {
@@ -139,19 +112,23 @@ export default function World({ posts, writeups, jobs, photos }) {
             if (label && sign.current) {
               const half = sign.current.offsetWidth / 2 + 8;
               const x = Math.max(half, Math.min(view.current.clientWidth - half, label[0]));
-              sign.current.style.transform = `translate(${Math.round(x)}px, ${Math.round(Math.max(110, label[1]))}px) translate(-50%, -100%)`;
+              put(sign.current, 'transform', `translate(${Math.round(x)}px, ${Math.round(Math.max(110, label[1]))}px) translate(-50%, -100%)`);
             }
             const far = Math.hypot(away[0], away[1] * 3); // up and down it would run into the buttons
             if (title.current) {
-              title.current.style.setProperty('--sky', `${Math.round(sky)}px`);
-              title.current.style.transform = `translate(${Math.round(away[0])}px, ${Math.round(away[1])}px)`;
-              title.current.style.opacity = Math.max(0, 1 - far / Math.max(240, view.current.clientWidth * 0.3));
+              const seen = Math.max(0, 1 - far / Math.max(240, view.current.clientWidth * 0.3));
+              put(title.current, 'opacity', seen.toFixed(2));
+              if (seen) {
+                put(title.current, '--sky', `${Math.round(sky)}px`);
+                put(title.current, 'transform', `translate(${Math.round(away[0])}px, ${Math.round(away[1])}px)`);
+              }
             }
             if (!hasMoved && far > 40) {
               hasMoved = true;
               setMoved(true);
             }
-            if (depth.current) depth.current.textContent = m == null ? '' : say.current.depth(m);
+            const deep = m == null ? '' : say.current.depth(m);
+            if (depth.current && depth.current.textContent !== deep) depth.current.textContent = deep;
             if (p !== atPlank) {
               atPlank = p;
               setPlank(p);
@@ -202,17 +179,20 @@ export default function World({ posts, writeups, jobs, photos }) {
       if (name) engine.current.press(name, true);
       else if (!e.repeat) engine.current.use();
     };
-    const up = (e) => {
-      if (KEYS[e.code] && engine.current) engine.current.press(KEYS[e.code], false);
-    };
     const drop = () => engine.current && engine.current.release();
+    const up = (e) => {
+      if (e.key === 'Meta') drop(); // a Mac or an iPad says nothing about keys let go while Cmd is down
+      else if (KEYS[e.code] && engine.current) engine.current.press(KEYS[e.code], false);
+    };
     window.addEventListener('keydown', down);
     window.addEventListener('keyup', up);
     window.addEventListener('blur', drop);
+    document.addEventListener('visibilitychange', drop);
     return () => {
       window.removeEventListener('keydown', down);
       window.removeEventListener('keyup', up);
       window.removeEventListener('blur', drop);
+      document.removeEventListener('visibilitychange', drop);
     };
   }, []);
 
@@ -310,13 +290,7 @@ export default function World({ posts, writeups, jobs, photos }) {
         <kbd aria-hidden="true">E</kbd>
       </button>
 
-      <div className="pads">
-        <Hold name="left" label={w.left} onHold={hold} />
-        <Hold name="right" label={w.right} onHold={hold} />
-        <span />
-        {plank && <Hold name="down" label={w.down} onHold={hold} />}
-        <Hold name="jump" label={w.jump} onHold={hold} />
-      </div>
+      <Pads words={w} plank={plank} onHold={hold} />
 
       <div className="world-foot">
         <p className={moved ? 'hint off' : 'hint'}>

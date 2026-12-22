@@ -31,17 +31,17 @@ const site = {
       en: [
         "I was raised in Wenxi, a town on a river in China, until I was seven. Then I moved to Spain. I grew up in Madrid and study Computer Science at UC3M. I spent 2025\u20132026 on an Erasmus year at NTNU in Trondheim, Norway, and in autumn 2026 I was a software engineering intern at Omnesia Technologies, which builds software for EU customs.",
         "I care about software that is reliable, readable, and honest about what it does. I like systems you can reason about, code you can re-read six months later, and teammates you can ship with.",
-        "In Trondheim I contributed to Vortex NTNU\u2019s underwater-robot simulation stack. Outside of coursework I work through distributed-systems and compilers material on the side and play esports competitively with Iberian Raiders.",
+        "In Trondheim I contributed to Vortex NTNU\u2019s underwater-robot simulation stack. Outside of coursework I work through distributed-systems and compilers material on the side and play League of Legends with Iberian Raiders, the team I came second with in a Trondheim tournament.",
       ],
       es: [
         "Me crie en Wenxi, un pueblo de China junto a un r\u00EDo, hasta los siete a\u00F1os. Despu\u00E9s me mud\u00E9 a Espa\u00F1a. Crec\u00ED en Madrid y estudio Ingenier\u00EDa Inform\u00E1tica en la UC3M. Pas\u00E9 el curso 2025\u20132026 de Erasmus en la NTNU, en Trondheim (Noruega), y en oto\u00F1o de 2026 hice pr\u00E1cticas de ingenier\u00EDa de software en Omnesia Technologies, que desarrolla software para las aduanas de la UE.",
         "Me importa el software fiable, legible y honesto con lo que hace. Me gustan los sistemas sobre los que se puede razonar, el c\u00F3digo que se entiende medio a\u00F1o despu\u00E9s y los equipos con los que se puede entregar de verdad.",
-        "En Trondheim colabor\u00E9 con Vortex NTNU en su pila de simulaci\u00F3n de robots submarinos. Fuera de las asignaturas repaso sistemas distribuidos y compiladores por mi cuenta y compito en esports con Iberian Raiders.",
+        "En Trondheim colabor\u00E9 con Vortex NTNU en su pila de simulaci\u00F3n de robots submarinos. Fuera de las asignaturas repaso sistemas distribuidos y compiladores por mi cuenta y juego a League of Legends con Iberian Raiders, el equipo con el que qued\u00E9 segundo en un torneo de Trondheim.",
       ],
       zh: [
         "\u4E03\u5C81\u4EE5\u524D\u6211\u4F4F\u5728\u4E2D\u56FD\u6E29\u6EAA\uFF0C\u4E00\u5EA7\u6C5F\u8FB9\u7684\u5C0F\u9547\uFF0C\u540E\u6765\u642C\u5230\u897F\u73ED\u7259\u3002\u6211\u5728\u9A6C\u5FB7\u91CC\u957F\u5927\uFF0C\u5728\u5361\u6D1B\u65AF\u4E09\u4E16\u5927\u5B66\uFF08UC3M\uFF09\u4E3B\u4FEE\u8BA1\u7B97\u673A\u4E13\u4E1A\uFF0C2025\u20132026 \u5B66\u5E74\u5728\u632A\u5A01\u79D1\u6280\u5927\u5B66\uFF08NTNU\uFF09\u4EA4\u6362\u5B66\u4E60\uFF0C2026 \u5E74\u79CB\u5B63\u5728\u5F00\u53D1\u6B27\u76DF\u6D77\u5173\u8F6F\u4EF6\u7684 Omnesia Technologies \u62C5\u4EFB\u8F6F\u4EF6\u5DE5\u7A0B\u5B9E\u4E60\u751F\u3002",
         "\u6211\u5728\u610F\u8F6F\u4EF6\u662F\u5426\u53EF\u9760\u3001\u6613\u8BFB\uFF0C\u662F\u5426\u5982\u5B9E\u8BF4\u660E\u81EA\u5DF1\u505A\u4E86\u4EC0\u4E48\u3002\u6211\u559C\u6B22\u53EF\u4EE5\u63A8\u5BFC\u7684\u7CFB\u7EDF\uFF0C\u559C\u6B22\u534A\u5E74\u540E\u91CD\u8BFB\u4ECD\u80FD\u770B\u61C2\u7684\u4EE3\u7801\uFF0C\u559C\u6B22\u80FD\u4E00\u8D77\u4EA4\u4ED8\u7684\u961F\u53CB\u3002",
-        "\u5728\u7279\u9686\u8D6B\u59C6\u671F\u95F4\uFF0C\u6211\u53C2\u4E0E\u4E86 Vortex NTNU \u7684\u6C34\u4E0B\u673A\u5668\u4EBA\u4EFF\u771F\u6846\u67B6\u5F00\u53D1\u3002\u8BFE\u7A0B\u4E4B\u5916\uFF0C\u6211\u81EA\u5B66\u5206\u5E03\u5F0F\u7CFB\u7EDF\u548C\u7F16\u8BD1\u539F\u7406\uFF0C\u5E76\u4F5C\u4E3A Iberian Raiders \u7684\u9009\u624B\u53C2\u52A0\u7535\u7ADE\u8054\u8D5B\u3002",
+        "\u5728\u7279\u9686\u8D6B\u59C6\u671F\u95F4\uFF0C\u6211\u53C2\u4E0E\u4E86 Vortex NTNU \u7684\u6C34\u4E0B\u673A\u5668\u4EBA\u4EFF\u771F\u6846\u67B6\u5F00\u53D1\u3002\u8BFE\u7A0B\u4E4B\u5916\uFF0C\u6211\u81EA\u5B66\u5206\u5E03\u5F0F\u7CFB\u7EDF\u548C\u7F16\u8BD1\u539F\u7406\uFF0C\u5E76\u968F Iberian Raiders \u6218\u961F\u6253\u300A\u82F1\u96C4\u8054\u76DF\u300B\uFF0C\u5728\u7279\u9686\u8D6B\u59C6\u7684\u4E00\u9879\u6BD4\u8D5B\u4E2D\u62FF\u5230\u7B2C\u4E8C\u540D\u3002",
       ],
     },
 
@@ -104,6 +104,15 @@ const site = {
         textEn: 'Studied at NTNU and worked on underwater-robot simulation with Vortex NTNU (ROS2, C++, Stonefish).',
         textEs: 'Estudi\u00E9 en la NTNU y trabaj\u00E9 en simulaci\u00F3n de robots submarinos con Vortex NTNU (ROS2, C++, Stonefish).',
         textZh: '\u5728 NTNU \u5B66\u4E60\uFF0C\u5E76\u53C2\u4E0E Vortex NTNU \u7684\u6C34\u4E0B\u673A\u5668\u4EBA\u4EFF\u771F\u5DE5\u4F5C\uFF08ROS2\u3001C++\u3001Stonefish\uFF09\u3002',
+      },
+      {
+        year: '2025',
+        titleEn: 'Volunteer host \u00B7 UKA, Trondheim',
+        titleEs: 'Voluntario \u00B7 UKA, Trondheim',
+        titleZh: '\u5FD7\u613F\u8005 \u00B7 UKA\uFF0C\u7279\u9686\u8D6B\u59C6',
+        textEn: 'September to November. UKA is the largest cultural festival in Norway, and about 2,000 student volunteers run it every other autumn. I was a \u201Cvert\u201D, Norwegian for host: one of many volunteers behind a concert. We set up the fences and patrolled the grounds.',
+        textEs: 'De septiembre a noviembre. UKA es el mayor festival cultural de Noruega, y lo sacan adelante cada dos oto\u00F1os unos 2000 estudiantes voluntarios. Fui \u00ABvert\u00BB, anfitri\u00F3n en noruego: uno de los muchos voluntarios de un concierto. Montamos las vallas e hicimos rondas por el recinto.',
+        textZh: '9 \u6708\u81F3 11 \u6708\u3002UKA \u662F\u632A\u5A01\u6700\u5927\u7684\u6587\u5316\u8282\uFF0C\u6BCF\u4E24\u5E74\u79CB\u5929\u4E3E\u529E\u4E00\u6B21\uFF0C\u7531\u7EA6 2,000 \u540D\u5B66\u751F\u5FD7\u613F\u8005\u8FD0\u8425\u3002\u6211\u62C5\u4EFB vert\uFF08\u632A\u5A01\u8BED\uFF0C\u610F\u4E3A\u201C\u63A5\u5F85\u5458\u201D\uFF09\uFF0C\u662F\u4E00\u573A\u6F14\u5531\u4F1A\u80CC\u540E\u4F17\u591A\u5FD7\u613F\u8005\u4E2D\u7684\u4E00\u5458\uFF1A\u642D\u5EFA\u56F4\u680F\uFF0C\u5728\u573A\u5730\u5DE1\u903B\u3002',
       },
       {
         year: '2021\u2013',

@@ -29,6 +29,7 @@ const world = {
     source: 'Code on GitHub',
     readPost: 'Read the post',
     things: {
+      uka: { links: [{ label: 'About UKA', href: 'https://www.uka.no/en/info/' }] },
       home: {
         title: 'Where I was raised',
         text: 'I was raised here in Wenxi, a town on a river, until I was seven. Then I moved to Spain.',
@@ -76,6 +77,7 @@ const world = {
     source: 'Código en GitHub',
     readPost: 'Leer la entrada',
     things: {
+      uka: { links: [{ label: 'Sobre UKA', href: 'https://www.uka.no/en/info/' }] },
       home: {
         title: 'Donde me crie',
         text: 'Me crie aquí, en Wenxi, un pueblo junto a un río, hasta los siete años. Después me mudé a España.',
@@ -123,6 +125,7 @@ const world = {
     source: 'GitHub 代码',
     readPost: '阅读文章',
     things: {
+      uka: { links: [{ label: 'UKA 官网', href: 'https://www.uka.no/en/info/' }] },
       home: {
         title: '我小时候的家',
         text: '七岁以前，我一直住在温溪，一座江边的小镇。后来搬到了西班牙。',

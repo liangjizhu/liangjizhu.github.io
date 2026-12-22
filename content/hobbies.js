@@ -59,11 +59,11 @@ const hobbies = [
       },
       {
         label: { en: 'Team play', es: 'En equipo', zh: '战队' },
-        value: { en: 'Second place in Trondheim', es: 'Segundo puesto en Trondheim', zh: '特隆赫姆，第二名' },
+        value: { en: 'Second place with Iberian Raiders', es: 'Segundo puesto con Iberian Raiders', zh: '随 Iberian Raiders 获第二名' },
         text: {
-          en: 'I played in a team, in a tournament linked to NTNU’s esports community. We came second in our division, the seventh if I remember right.',
-          es: 'Jugué con un equipo en un torneo vinculado a la comunidad de esports de la NTNU. Quedamos segundos en nuestra división, la séptima si no recuerdo mal.',
-          zh: '我随队参加了一项与 NTNU 电竞社群有关的比赛，在我们所在的级别（印象中是第七级）拿到第二名。',
+          en: 'This was in Trondheim, in a tournament linked to NTNU’s esports community. We came second in our division, the seventh if I remember right.',
+          es: 'Fue en Trondheim, en un torneo vinculado a la comunidad de esports de la NTNU. Quedamos segundos en nuestra división, la séptima si no recuerdo mal.',
+          zh: '那是特隆赫姆一项与 NTNU 电竞社群有关的比赛，我们在所在的级别（印象中是第七级）拿到第二名。',
         },
       },
     ],
