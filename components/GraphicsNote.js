@@ -39,14 +39,11 @@ export default function GraphicsNote() {
       // it comes back next time
     }
   };
-  // The setting goes by its name in the language of the browser, not of the page.
-  const language = window.navigator.language.slice(0, 2);
-  const name = words.setting[language] || words.setting.en;
 
   return (
     <div className="graphics-note">
       <p>
-        {words.lighter} {browser.firefox ? words.firefox : words.chrome(name)}
+        {words.lighter} {browser.firefox ? words.firefox : words.chrome}
       </p>
       <p>
         <code>{browser.address}</code>
