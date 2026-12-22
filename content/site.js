@@ -29,19 +29,19 @@ const site = {
   about: {
     story: {
       en: [
-        "I grew up in Madrid, studied Computer Science at UC3M, and I\u2019m currently on an Erasmus year at NTNU in Trondheim, Norway.",
+        "I grew up in Madrid and study Computer Science at UC3M. I spent 2025\u20132026 on an Erasmus year at NTNU in Trondheim, Norway, and in autumn 2026 I was a software engineering intern at Omnesia Technologies, which builds software for EU customs.",
         "I care about software that is reliable, readable, and honest about what it does. I like systems you can reason about, code you can re-read six months later, and teammates you can ship with.",
-        "Outside of coursework I contribute to Vortex NTNU\u2019s underwater-robot simulation stack, work through distributed-systems and compilers material on the side, and play esports competitively with Iberian Raiders.",
+        "In Trondheim I contributed to Vortex NTNU\u2019s underwater-robot simulation stack. Outside of coursework I work through distributed-systems and compilers material on the side and play esports competitively with Iberian Raiders.",
       ],
       es: [
-        "Crec\u00ED en Madrid, estudio Ingenier\u00EDa Inform\u00E1tica en la UC3M y este curso estoy de Erasmus en NTNU, Trondheim (Noruega).",
+        "Crec\u00ED en Madrid y estudio Ingenier\u00EDa Inform\u00E1tica en la UC3M. Pas\u00E9 el curso 2025\u20132026 de Erasmus en la NTNU, en Trondheim (Noruega), y en oto\u00F1o de 2026 hice pr\u00E1cticas de ingenier\u00EDa de software en Omnesia Technologies, que desarrolla software para las aduanas de la UE.",
         "Me importa el software fiable, legible y honesto con lo que hace. Me gustan los sistemas sobre los que se puede razonar, el c\u00F3digo que se entiende medio a\u00F1o despu\u00E9s y los equipos con los que se puede entregar de verdad.",
-        "Fuera de las asignaturas colaboro con Vortex NTNU en su pila de simulaci\u00F3n de robots submarinos, repaso sistemas distribuidos y compiladores por mi cuenta, y compito en esports con Iberian Raiders.",
+        "En Trondheim colabor\u00E9 con Vortex NTNU en su pila de simulaci\u00F3n de robots submarinos. Fuera de las asignaturas repaso sistemas distribuidos y compiladores por mi cuenta y compito en esports con Iberian Raiders.",
       ],
       zh: [
-        "\u6211\u5728\u9A6C\u5FB7\u91CC\u957F\u5927\uFF0C\u5728\u5361\u6D1B\u65AF\u4E09\u4E16\u5927\u5B66\uFF08UC3M\uFF09\u4E3B\u4FEE\u8BA1\u7B97\u673A\u4E13\u4E1A\uFF0C\u76EE\u524D\u6B63\u5728\u632A\u5A01\u79D1\u6280\u5927\u5B66\uFF08NTNU\uFF09\u4EA4\u6362\u5B66\u4E60\u3002",
+        "\u6211\u5728\u9A6C\u5FB7\u91CC\u957F\u5927\uFF0C\u5728\u5361\u6D1B\u65AF\u4E09\u4E16\u5927\u5B66\uFF08UC3M\uFF09\u4E3B\u4FEE\u8BA1\u7B97\u673A\u4E13\u4E1A\uFF0C2025\u20132026 \u5B66\u5E74\u5728\u632A\u5A01\u79D1\u6280\u5927\u5B66\uFF08NTNU\uFF09\u4EA4\u6362\u5B66\u4E60\uFF0C2026 \u5E74\u79CB\u5B63\u5728\u5F00\u53D1\u6B27\u76DF\u6D77\u5173\u8F6F\u4EF6\u7684 Omnesia Technologies \u62C5\u4EFB\u8F6F\u4EF6\u5DE5\u7A0B\u5B9E\u4E60\u751F\u3002",
         "\u6211\u5728\u610F\u4EE3\u7801\u662F\u5426\u53EF\u9760\u3001\u6613\u8BFB\u3001\u8D28\u671F\u8BDA\u5B9E\u3002\u6211\u559C\u6B22\u53EF\u4EE5\u63A8\u5BFC\u7684\u7CFB\u7EDF\uFF0C\u559C\u6B22\u534A\u5E74\u540E\u91CD\u8BFB\u4ECD\u80FD\u770B\u61C2\u7684\u4EE3\u7801\uFF0C\u559C\u6B22\u80FD\u4E00\u8D77\u4EA4\u4ED8\u7684\u961F\u53CB\u3002",
-        "\u8BFE\u7A0B\u4E4B\u5916\uFF0C\u6211\u53C2\u4E0E Vortex NTNU \u7684\u6C34\u4E0B\u673A\u5668\u4EBA\u4EFF\u771F\u6846\u67B6\u5F00\u53D1\uFF0C\u81EA\u5B66\u5206\u5E03\u5F0F\u7CFB\u7EDF\u548C\u7F16\u8BD1\u539F\u7406\uFF0C\u5E76\u4F5C\u4E3A Iberian Raiders \u7684\u9009\u624B\u53C2\u52A0\u7535\u7ADE\u8054\u8D5B\u3002",
+        "\u5728\u7279\u9686\u8D6B\u59C6\u671F\u95F4\uFF0C\u6211\u53C2\u4E0E\u4E86 Vortex NTNU \u7684\u6C34\u4E0B\u673A\u5668\u4EBA\u4EFF\u771F\u6846\u67B6\u5F00\u53D1\u3002\u8BFE\u7A0B\u4E4B\u5916\uFF0C\u6211\u81EA\u5B66\u5206\u5E03\u5F0F\u7CFB\u7EDF\u548C\u7F16\u8BD1\u539F\u7406\uFF0C\u5E76\u4F5C\u4E3A Iberian Raiders \u7684\u9009\u624B\u53C2\u52A0\u7535\u7ADE\u8054\u8D5B\u3002",
       ],
     },
 
@@ -81,16 +81,25 @@ const site = {
 
     timeline: [
       {
+        year: '2026',
+        titleEn: 'Software Engineering Intern \u00B7 Omnesia Technologies, Madrid',
+        titleEs: 'Ingeniero de software en pr\u00E1cticas \u00B7 Omnesia Technologies, Madrid',
+        titleZh: '\u8F6F\u4EF6\u5DE5\u7A0B\u5B9E\u4E60\u751F \u00B7 Omnesia Technologies\uFF0C\u9A6C\u5FB7\u91CC',
+        textEn: 'October to November. Worked on an AI-based platform for EU customs: document reading, ERP integration and company-name matching. Directed an AI coding agent, reviewed its code and validated the results.',
+        textEs: 'De octubre a noviembre. Trabaj\u00E9 en una plataforma basada en IA para las aduanas de la UE: lectura de documentos, integraci\u00F3n con un ERP y emparejamiento de nombres de empresas. Dirig\u00ED un agente de programaci\u00F3n con IA, revis\u00E9 su c\u00F3digo y valid\u00E9 los resultados.',
+        textZh: '10 \u6708\u81F3 11 \u6708\u3002\u53C2\u4E0E\u9762\u5411\u6B27\u76DF\u6D77\u5173\u7684 AI \u8F6F\u4EF6\u5E73\u53F0\u5F00\u53D1\uFF1A\u6587\u6863\u8BFB\u53D6\u3001ERP \u96C6\u6210\u548C\u4F01\u4E1A\u540D\u79F0\u5339\u914D\u3002\u6307\u6325 AI \u7F16\u7A0B\u4EE3\u7406\uFF0C\u5BA1\u67E5\u5176\u4EE3\u7801\u5E76\u9A8C\u8BC1\u7ED3\u679C\u3002',
+      },
+      {
         year: '2025\u20132026',
         titleEn: 'Erasmus \u00B7 NTNU, Trondheim',
         titleEs: 'Erasmus \u00B7 NTNU, Trondheim',
         titleZh: 'Erasmus \u4EA4\u6362 \u00B7 \u632A\u5A01\u79D1\u6280\u5927\u5B66',
-        textEn: 'Studying at NTNU and building underwater-robot simulation with Vortex NTNU (ROS2, C++, Stonefish).',
-        textEs: 'Estudio en NTNU y desarrollo simulaci\u00F3n de robots submarinos con Vortex NTNU (ROS2, C++, Stonefish).',
-        textZh: '\u5728 NTNU \u5B66\u4E60\uFF0C\u5E76\u4E0E Vortex NTNU \u5408\u4F5C\u5F00\u53D1\u6C34\u4E0B\u673A\u5668\u4EBA\u4EFF\u771F\uFF08ROS2\u3001C++\u3001Stonefish\uFF09\u3002',
+        textEn: 'Studied at NTNU and worked on underwater-robot simulation with Vortex NTNU (ROS2, C++, Stonefish).',
+        textEs: 'Estudi\u00E9 en la NTNU y trabaj\u00E9 en simulaci\u00F3n de robots submarinos con Vortex NTNU (ROS2, C++, Stonefish).',
+        textZh: '\u5728 NTNU \u5B66\u4E60\uFF0C\u5E76\u53C2\u4E0E Vortex NTNU \u7684\u6C34\u4E0B\u673A\u5668\u4EBA\u4EFF\u771F\u5DE5\u4F5C\uFF08ROS2\u3001C++\u3001Stonefish\uFF09\u3002',
       },
       {
-        year: '2021\u20132025',
+        year: '2021\u2013',
         titleEn: 'CS Bachelor \u00B7 UC3M Madrid',
         titleEs: 'Grado en Inform\u00E1tica \u00B7 UC3M',
         titleZh: '\u8BA1\u7B97\u673A\u5B66\u58EB \u00B7 UC3M',
