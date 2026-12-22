@@ -31,6 +31,7 @@ export default function Road({ title, text }) {
       label: () => box.current,
       getWeather: () => weather.current,
       onCount: (n, all, sight) => setReading({ n, all, sight }),
+      onLost: () => setLive(false), // back to the still picture
     })
       .then((s) => {
         if (!s) return;
