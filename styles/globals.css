@@ -623,6 +623,11 @@ main {
   right: var(--side);
   top: clamp(72px, 13vh, 128px);
   pointer-events: none;
+  transition: color 1s;
+}
+
+.world.is-night .world-title {
+  color: #f1f6ff;
 }
 
 .world h1,
@@ -1096,6 +1101,11 @@ main {
   margin-top: 4px;
 }
 
+
+.tally .pixel {
+  margin-top: 10px;
+}
+
 .hobbies .tally {
   gap: 10px;
   margin-top: 12px;
@@ -1158,6 +1168,10 @@ main {
     padding: 10px 14px 12px;
     border-radius: 3px;
     background: #f4f7fa;
+  }
+
+  .world.is-night .world-title {
+    color: var(--ink);
   }
 
   .world h1,

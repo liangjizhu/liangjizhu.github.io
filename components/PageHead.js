@@ -15,7 +15,7 @@ export default function PageHead({ title, text, picture, narrow, children }) {
           {children}
         </div>
         {picture === 'drone' && (
-          <img className="drone" src="/scene/drone.webp" alt="" width="471" height="297" />
+          <img className="drone" src="/scene/drone.webp" alt="" width="1051" height="587" />
         )}
       </div>
     </header>

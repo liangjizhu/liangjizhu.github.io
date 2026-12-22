@@ -12,7 +12,7 @@ links:
     href: "/blog/simulator-lessons"
 ---
 
-Testing an underwater vehicle takes water, a working vehicle and people around it. A simulator lets a team try its software before any of those are available. I spent seven months contributing to that side of Vortex NTNU, working with ROS2, C++ and Stonefish.
+Testing an underwater vehicle takes water, a working vehicle and people around it. A simulator lets a team try its software before any of those are available. During my Erasmus year I contributed to that side of Vortex NTNU, working with ROS2, C++ and Stonefish.
 
 ## The setup
 

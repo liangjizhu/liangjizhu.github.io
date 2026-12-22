@@ -42,7 +42,7 @@ const home = {
       altitude: 'Above the seabed',
       camera: 'Camera sees',
       sonarSees: 'Sonar sees',
-      about: 'Stir up the water and the camera goes blind, while the sonar keeps drawing the same shapes. That is the reason to combine the two. The scene was made for this page and is not Vortex’s simulator.',
+      about: 'Stir up the water and the camera goes blind, while the sonar keeps drawing the same shapes. That is the reason to combine the two. The drone is Nautilus, which Vortex NTNU presented in 2026, drawn from the team’s open 3D model. The rest of the scene was made for this page and is not Vortex’s simulator.',
     },
 
     writeup: 'Read the write-up',
@@ -70,7 +70,7 @@ const home = {
 
     bottomTitle: 'You reached the bottom',
     bottom: 'This is as deep as the Trondheim fjord goes: 617 metres. If you came this far, write to me.',
-    colophon: 'The mountains and the fjord are drawn from real elevation data: Terrain Tiles, with data © Kartverket, Copernicus EU-DEM and USGS. World map: Natural Earth. The red comes from the surname 朱, which means vermilion.',
+    colophon: 'The mountains and the fjord are drawn from real elevation data: Terrain Tiles, with data © Kartverket, Copernicus EU-DEM and USGS. World map: Natural Earth. The drone is rendered from Vortex NTNU’s Nautilus model (MIT license). The red comes from the surname 朱, which means vermilion.',
 
     role: 'Role',
     period: 'Period',
@@ -117,7 +117,7 @@ const home = {
       altitude: 'Sobre el fondo',
       camera: 'La cámara ve',
       sonarSees: 'El sónar ve',
-      about: 'Enturbia el agua y la cámara se queda ciega, mientras el sónar sigue dibujando las mismas formas. Por eso merece la pena combinarlos. La escena se hizo para esta página y no es el simulador de Vortex.',
+      about: 'Enturbia el agua y la cámara se queda ciega, mientras el sónar sigue dibujando las mismas formas. Por eso merece la pena combinarlos. El dron es Nautilus, que Vortex NTNU presentó en 2026, dibujado a partir del modelo 3D abierto del equipo. El resto de la escena se hizo para esta página y no es el simulador de Vortex.',
     },
 
     writeup: 'Leer el artículo',
@@ -145,7 +145,7 @@ const home = {
 
     bottomTitle: 'Has llegado al fondo',
     bottom: 'El fiordo de Trondheim no baja más: 617 metros. Si has llegado hasta aquí, escríbeme.',
-    colophon: 'Las montañas y el fiordo están dibujados con datos reales de elevación: Terrain Tiles, con datos © Kartverket, Copernicus EU-DEM y USGS. Mapa del mundo: Natural Earth. El rojo viene del apellido 朱, que significa bermellón.',
+    colophon: 'Las montañas y el fiordo están dibujados con datos reales de elevación: Terrain Tiles, con datos © Kartverket, Copernicus EU-DEM y USGS. Mapa del mundo: Natural Earth. El dron se ha generado a partir del modelo de Nautilus de Vortex NTNU (licencia MIT). El rojo viene del apellido 朱, que significa bermellón.',
 
     role: 'Papel',
     period: 'Fechas',
@@ -192,7 +192,7 @@ const home = {
       altitude: '离海底',
       camera: '相机可见',
       sonarSees: '声纳可见',
-      about: '把水搅浑，相机就看不见了，声纳却依然能画出同样的轮廓。这正是把两者结合起来的理由。这个场景专为本页制作，并不是 Vortex 的仿真器。',
+      about: '把水搅浑，相机就看不见了，声纳却依然能画出同样的轮廓。这正是把两者结合起来的理由。画面中的无人机是 Vortex NTNU 于 2026 年发布的 Nautilus，根据团队公开的三维模型绘制。场景的其余部分专为本页制作，并不是 Vortex 的仿真器。',
     },
 
     writeup: '阅读项目详情',
@@ -220,7 +220,7 @@ const home = {
 
     bottomTitle: '你到底了',
     bottom: '特隆赫姆峡湾最深处就在这里：617 米。既然都潜到这里了，给我写封信吧。',
-    colophon: '山与峡湾依据真实高程数据绘制：Terrain Tiles，数据 © Kartverket、Copernicus EU-DEM 和 USGS。世界地图：Natural Earth。网站的红色取自姓氏「朱」，即朱红。',
+    colophon: '山与峡湾依据真实高程数据绘制：Terrain Tiles，数据 © Kartverket、Copernicus EU-DEM 和 USGS。世界地图：Natural Earth。无人机图像由 Vortex NTNU 的 Nautilus 模型（MIT 许可）渲染而成。网站的红色取自姓氏「朱」，即朱红。',
 
     role: '角色',
     period: '时间',

@@ -12,7 +12,7 @@ links:
     href: "/blog/simulator-lessons"
 ---
 
-Probar un vehículo submarino exige agua, un vehículo que funcione y gente alrededor. Un simulador permite probar el software antes de tener nada de eso. Durante siete meses colaboré en esa parte de Vortex NTNU, con ROS2, C++ y Stonefish.
+Probar un vehículo submarino exige agua, un vehículo que funcione y gente alrededor. Un simulador permite probar el software antes de tener nada de eso. Durante mi año de Erasmus colaboré en esa parte de Vortex NTNU, con ROS2, C++ y Stonefish.
 
 ## El entorno
 

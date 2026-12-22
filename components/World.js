@@ -11,6 +11,7 @@ import words from '../content/world';
 import site from '../content/site';
 
 const STORE = 'ljz.found';
+const UNCOUNTED = /^(photos:|study$)/;
 const [WIDEST] = lensesOf(hobbies.flatMap((h) => h.gear || []));
 const KEYS = {
   ArrowLeft: 'left',
@@ -23,6 +24,8 @@ const KEYS = {
   ArrowDown: 'down',
   KeyS: 'down',
 };
+// An old one. It calls the drone before every place has been found.
+const CODE = 'ArrowUp ArrowUp ArrowDown ArrowDown ArrowLeft ArrowRight ArrowLeft ArrowRight KeyB KeyA';
 // These also scroll the page, so they only steer once the visitor is playing.
 const SCROLLS = ['ArrowUp', 'ArrowDown', 'Space'];
 
@@ -85,6 +88,7 @@ export default function World({ posts, writeups, jobs, photos }) {
   const [shot, setShot] = useState(null);
   const [lens, setLens] = useState(WIDEST);
   const [flash, setFlash] = useState(false);
+  const [night, setNight] = useState(false);
   say.current = w;
 
   const info = useCallback(
@@ -93,7 +97,7 @@ export default function World({ posts, writeups, jobs, photos }) {
   );
 
   const open = useCallback((id) => {
-    if (!id.startsWith('photos:') && !found.current.has(id)) {
+    if (!UNCOUNTED.test(id) && !found.current.has(id)) {
       found.current.add(id);
       setCount(found.current.size);
       try {
@@ -125,6 +129,8 @@ export default function World({ posts, writeups, jobs, photos }) {
           onNear: setNear,
           onOpen: open,
           onCity: setCity,
+          onNight: setNight,
+          escort: found.current.size === allThings.length,
           onReady: () => !gone && setReady(true),
           onTick: ({ label, away, sky, depth: m, plank: p }) => {
             if (gone) return;
@@ -176,8 +182,14 @@ export default function World({ posts, writeups, jobs, photos }) {
       const seen = Math.min(box.bottom, window.innerHeight) - Math.max(box.top, 0);
       return seen > box.height * 0.5;
     };
+    let typed = [];
     const down = (e) => {
       if (e.code === 'Escape') playing.current = false;
+      if (!e.repeat && listening(e)) {
+        typed = [...typed, e.code].slice(-10);
+        if (typed.join(' ') === CODE) engine.current.follow();
+        if (e.code === 'KeyN') engine.current.toggleNight();
+      }
       const name = KEYS[e.code];
       const use = e.code === 'KeyE' || (e.code === 'Enter' && document.activeElement === view.current);
       if ((!name && !use) || !listening(e)) return;
@@ -211,7 +223,10 @@ export default function World({ posts, writeups, jobs, photos }) {
 
   const closed = () => {
     setOpened(null);
-    if (engine.current) engine.current.pause(false);
+    if (engine.current) {
+      engine.current.pause(false);
+      if (all > 0 && count === all) engine.current.follow();
+    }
     if (playing.current) view.current.focus({ preventScroll: true });
   };
   const hold = useCallback((name, on) => engine.current && engine.current.press(name, on), []);
@@ -239,7 +254,7 @@ export default function World({ posts, writeups, jobs, photos }) {
   const hasCamera = count > 0 && found.current.has('camera');
 
   return (
-    <section className={`world${ready ? ' is-live' : ''}`} ref={section} aria-label={home.placesTitle}>
+    <section className={`world${ready ? ' is-live' : ''}${night ? ' is-night' : ''}`} ref={section} aria-label={home.placesTitle}>
       <img className="world-still" src="/world/still.webp" alt="" />
       <canvas
         ref={view}

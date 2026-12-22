@@ -98,7 +98,7 @@ export default function Home({ posts, writeups, jobs, photos }) {
               <p className="big">{pickLocalized(drone.summary, locale)}</p>
               {go(drone)}
             </div>
-            <img className="drone" src="/scene/drone.webp" alt="" loading="lazy" width="471" height="297" />
+            <img className="drone" src="/scene/drone.webp" alt="" loading="lazy" width="1051" height="587" />
           </section>
 
           <section className="wrap band">

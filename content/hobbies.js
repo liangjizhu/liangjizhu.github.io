@@ -1,16 +1,22 @@
 // What Liang does outside work. Shown on the about page and in the world on
 // the home page. Dates are on purpose approximate. `facts` is optional: a few
-// lines with a label, a value and a sentence.
+// lines with a label and a value, and maybe a sentence or a drawing.
+// `kg` draws the bar with that weight on it.
 
 const hobbies = [
   {
     id: 'gym',
-    title: { en: 'Powerlifting', es: 'Powerlifting', zh: '力量举' },
+    title: { en: 'Gym', es: 'Gimnasio', zh: '健身' },
     text: {
-      en: 'Squat, bench press and deadlift. This is what I go to the gym for.',
-      es: 'Sentadilla, press de banca y peso muerto. A eso voy al gimnasio.',
-      zh: '深蹲、卧推和硬拉。我去健身房就是为了练这三项。',
+      en: 'I train with weights. These are my best lifts so far.',
+      es: 'Entreno con pesas. Estas son mis mejores marcas hasta ahora.',
+      zh: '我平时做力量训练，这是我目前的最好成绩。',
     },
+    facts: [
+      { label: { en: 'Deadlift', es: 'Peso muerto', zh: '硬拉' }, value: { en: '180.5 kg', es: '180,5 kg', zh: '180.5 公斤' }, kg: 180.5 },
+      { label: { en: 'Squat', es: 'Sentadilla', zh: '深蹲' }, value: { en: '140 kg', es: '140 kg', zh: '140 公斤' }, kg: 140 },
+      { label: { en: 'Bench press', es: 'Press de banca', zh: '卧推' }, value: { en: '105 kg', es: '105 kg', zh: '105 公斤' }, kg: 105 },
+    ],
   },
   {
     id: 'climbing',
@@ -20,6 +26,17 @@ const hobbies = [
       es: 'Empecé a escalar cuando vivía en Noruega.',
       zh: '在挪威生活时开始接触攀岩。',
     },
+    facts: [
+      {
+        label: { en: 'Bouldering grade', es: 'Grado en búlder', zh: '抱石难度' },
+        value: { en: 'V3 to V5', es: 'De V3 a V5', zh: 'V3 到 V5' },
+        text: {
+          en: 'Bouldering is climbing low walls without a rope, over mats. Its V scale runs from V0 to V17.',
+          es: 'El búlder es escalar paredes bajas sin cuerda, sobre colchonetas. Su escala V va de V0 a V17.',
+          zh: '抱石是在不用绳索的矮墙上攀爬，下面铺着垫子。V 级难度从 V0 到 V17。',
+        },
+      },
+    ],
   },
   {
     id: 'league',

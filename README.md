@@ -76,7 +76,8 @@ other hidden data, then commit. A new folder is a new place. See
 `lib/world/cities.js` describes each city: the ground line, the water, and `things`, the
 places with something to read. A place refers to its text by id, for example
 `project:snow-pole` or `post:hello-from-trondheim`. To put a new project or post in the
-world, add a line there with an `x` and a sprite from `art.js`, or `chest: true`.
+world, add a line there with an `x` and a sprite from `art.js`, or `chest: true`. A click on
+the sun, or the N key, brings the night.
 
 ## Adding a new blog post
 
@@ -163,3 +164,8 @@ at the root — no `basePath` needed.
 ## License
 
 Code is MIT-licensed. Personal content (text, photos, CV) is &copy; Liang Ji Zhu.
+
+The drone pictures (`public/scene/drone*.webp`, `public/world/drone.webp`) are rendered from
+the Nautilus model in
+[vortex-stonefish-sim](https://github.com/vortexntnu/vortex-stonefish-sim), MIT License,
+Copyright (c) 2023 Vortex NTNU.
