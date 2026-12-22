@@ -1,7 +1,7 @@
 ---
 title: "Snow pole detection"
 lead: "Finding the thin roadside poles that mark a Norwegian road in winter, first with YOLOv8 and then with RF-DETR. The best model reached 72.64% mAP@50:95 on a hidden test set."
-role: "Computer vision project, TDT4265 at NTNU"
+role: "Two-person computer vision project with Fei Hu, TDT4265 at NTNU"
 period: "April 2026"
 links:
   - label: "Code and full results"
@@ -10,11 +10,11 @@ links:
 
 When snow covers the road, the poles on either side of it are one of the few ways left to tell where the road goes. This project trains detectors to find them in camera images, fast enough to be useful in a car.
 
-It was a mini-project for TDT4265, NTNU's computer vision and deep learning course. The test labels were hidden, and every submission was scored on a course leaderboard.
+I did it together with [Fei Hu](https://www.ntnu.edu/employees/fei.hu) as a mini-project for TDT4265, NTNU's computer vision and deep learning course. The test labels were hidden, and every submission was scored on a course leaderboard.
 
 ## The data
 
-The Poles2025 dataset was recorded in the Trøndelag region. I worked with two labelled subsets that look quite different from each other.
+The Poles2025 dataset was recorded in the Trøndelag region. We worked with two labelled subsets that look quite different from each other.
 
 | Subset | Train / val / test images | Format | Average pole, width × height |
 |---|---|---|---|

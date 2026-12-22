@@ -1,7 +1,7 @@
 ---
 title: "Detección de balizas de nieve"
 lead: "Localizar las finas balizas que marcan las carreteras noruegas en invierno, primero con YOLOv8 y después con RF-DETR. El mejor modelo alcanzó un 72,64 % de mAP@50:95 en un conjunto de test oculto."
-role: "Proyecto de visión por computador, TDT4265 en la NTNU"
+role: "Proyecto de visión por computador en pareja con Fei Hu, TDT4265 en la NTNU"
 period: "Abril de 2026"
 links:
   - label: "Código y resultados completos"
@@ -10,11 +10,11 @@ links:
 
 Cuando la nieve cubre la carretera, las balizas de los lados son de las pocas pistas que quedan para saber por dónde va. Este proyecto entrena detectores que las localizan en imágenes de cámara, con la rapidez necesaria para ser útiles en un coche.
 
-Fue un miniproyecto de TDT4265, la asignatura de visión por computador y aprendizaje profundo de la NTNU. Las etiquetas de test estaban ocultas y cada entrega se puntuaba en una clasificación del curso.
+Lo hice junto con [Fei Hu](https://www.ntnu.edu/employees/fei.hu) como miniproyecto de TDT4265, la asignatura de visión por computador y aprendizaje profundo de la NTNU. Las etiquetas de test estaban ocultas y cada entrega se puntuaba en una clasificación del curso.
 
 ## Los datos
 
-El conjunto Poles2025 se grabó en la región de Trøndelag. Trabajé con dos subconjuntos etiquetados que se parecen poco entre sí.
+El conjunto Poles2025 se grabó en la región de Trøndelag. Trabajamos con dos subconjuntos etiquetados que se parecen poco entre sí.
 
 | Subconjunto | Imágenes train / val / test | Formato | Baliza media, ancho × alto |
 |---|---|---|---|

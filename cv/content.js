@@ -80,7 +80,7 @@ module.exports = {
         items: [
           {
             title: 'Snow Pole Detection',
-            where: 'Computer Vision Project, NTNU',
+            where: 'Computer Vision Project with Fei Hu, NTNU',
             bullets: [
               'Trained and compared YOLOv8 and RF-DETR models that detect roadside snow poles for winter driving.',
               'Reached 72.64% mAP@50:95 with RF-DETR on a hidden test set, against 67.44% for a tuned YOLOv8 ensemble.',
@@ -181,7 +181,7 @@ module.exports = {
         items: [
           {
             title: 'Detección de balizas de nieve',
-            where: 'Proyecto de visión por computador, NTNU',
+            where: 'Proyecto de visión por computador con Fei Hu, NTNU',
             bullets: [
               'Entrenamiento y comparación de modelos YOLOv8 y RF-DETR para detectar balizas en conducción invernal.',
               '72,64 % de mAP@50:95 con RF-DETR en un test oculto, frente al 67,44 % de un conjunto YOLOv8 ajustado.',
@@ -282,7 +282,7 @@ module.exports = {
         items: [
           {
             title: '雪杆检测',
-            where: '计算机视觉项目，NTNU',
+            where: '计算机视觉项目，与 Fei Hu 合作，NTNU',
             bullets: [
               '训练并比较 YOLOv8 与 RF-DETR 模型，用于冬季驾驶环境下的雪杆检测。',
               'RF-DETR 在隐藏测试集上的 mAP@50:95 达到 72.64%，调优后的 YOLOv8 融合方案为 67.44%。',
