@@ -810,9 +810,13 @@ main {
   -webkit-touch-callout: none;
 }
 
-.pad:active {
+.pad.on {
   background: var(--red);
   color: #fff;
+}
+
+.pad.off {
+  visibility: hidden;
 }
 
 .pad svg {
