@@ -517,6 +517,40 @@ main {
   font-size: 15.5px;
 }
 
+.graphics-note {
+  margin-top: 12px;
+  padding-top: 11px;
+  border-top: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.graphics-note p + p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 16px;
+}
+
+.graphics-note code {
+  user-select: all;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.graphics-note button {
+  min-height: 32px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
 /* ---------- home: the road ---------- */
 
 .road {

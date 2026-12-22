@@ -2,6 +2,13 @@
 // Keys mirror across the three locales. Project titles, summaries and the
 // personal story live in projects.js, site.js and translations.js.
 
+// Chrome's own names for the setting. Visitors see the one in their browser's language.
+const graphicsSetting = {
+  en: 'Use graphics acceleration when available',
+  es: 'Usar la aceleración de gráficos cuando esté disponible',
+  zh: '使用图形加速功能（如果可用）',
+};
+
 const home = {
   en: {
     lead: 'Computer science student working on how machines see when conditions turn bad: through falling snow and in dark water.',
@@ -42,6 +49,14 @@ const home = {
       camera: 'Camera sees',
       sonarSees: 'Sonar sees',
       about: 'Stir up the water and the camera goes blind, while the sonar keeps drawing the same shapes. That is the reason to combine the two. The drone is Nautilus, which Vortex NTNU presented in 2026, drawn from the team’s open 3D model. The rest of the scene was made for this page and is not Vortex’s simulator.',
+    },
+
+    graphics: {
+      setting: graphicsSetting,
+      lighter: 'Your browser is not using your graphics card, so this is a lighter version.',
+      chrome: (name) => `For the full one, turn on “${name}” in your browser’s system settings and relaunch it. Copy this into the address bar:`,
+      firefox: 'For the full one, turn on hardware acceleration in your browser settings, under Performance, and restart it. Copy this into the address bar:',
+      hide: 'Hide',
     },
 
     writeup: 'Read the write-up',
@@ -118,6 +133,14 @@ const home = {
       about: 'Enturbia el agua y la cámara se queda ciega, mientras el sónar sigue dibujando las mismas formas. Por eso merece la pena combinarlos. El dron es Nautilus, que Vortex NTNU presentó en 2026, dibujado a partir del modelo 3D abierto del equipo. El resto de la escena se hizo para esta página y no es el simulador de Vortex.',
     },
 
+    graphics: {
+      setting: graphicsSetting,
+      lighter: 'Tu navegador no está usando la tarjeta gráfica, así que esta es una versión más ligera.',
+      chrome: (name) => `Para ver la completa, activa «${name}» en los ajustes de sistema del navegador y reinícialo. Copia esto en la barra de direcciones:`,
+      firefox: 'Para ver la completa, activa la aceleración por hardware en los ajustes del navegador, en Rendimiento, y reinícialo. Copia esto en la barra de direcciones:',
+      hide: 'Ocultar',
+    },
+
     writeup: 'Leer el artículo',
     allProjects: 'Todos los proyectos',
     allPosts: 'Todas las entradas',
@@ -190,6 +213,14 @@ const home = {
       camera: '相机可见',
       sonarSees: '声呐可见',
       about: '把水搅浑，相机就看不见了，声呐却依然能画出同样的轮廓。这正是把两者结合起来的理由。画面中的无人机是 Vortex NTNU 于 2026 年发布的 Nautilus，根据团队公开的三维模型绘制。场景的其余部分专为本页制作，并不是 Vortex 的仿真器。',
+    },
+
+    graphics: {
+      setting: graphicsSetting,
+      lighter: '你的浏览器没有使用显卡，所以这里显示的是简化版。',
+      chrome: (name) => `想看完整版，请在浏览器的系统设置中打开“${name}”，然后重新启动浏览器。把下面的地址复制到地址栏即可：`,
+      firefox: '想看完整版，请在浏览器设置的“性能”中打开硬件加速，然后重新启动浏览器。把下面的地址复制到地址栏即可：',
+      hide: '隐藏',
     },
 
     writeup: '阅读项目详情',

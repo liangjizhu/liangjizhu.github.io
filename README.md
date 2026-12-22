@@ -56,6 +56,8 @@ The result lands in `./out`.
 │   │                     terrain.js (tiles and light), engine.js (movement, drawing)
 │   ├── roadScene.js      Live snow pole detector on the snow pole page
 │   ├── seabedScene.js    Drone and sonar on the simulation page
+│   ├── roadPaint.js      The road, drawn without WebGL
+│   ├── seabedPaint.js    The seabed, drawn without WebGL
 │   ├── i18n.js           React context + useT() hook
 │   └── posts.js          Markdown post loader (runs at build time)
 ├── pages/                Next.js routes
@@ -164,6 +166,13 @@ at the root — no `basePath` needed.
 ## License
 
 Code is MIT-licensed. Personal content (text, photos, CV) is &copy; Liang Ji Zhu.
+
+Browsers without graphics acceleration get no WebGL. The road and the seabed are then drawn
+on a plain 2D canvas (`lib/roadPaint.js`, `lib/seabedPaint.js`), and a note on the page says how
+to turn acceleration on. To see this version, turn off "Use graphics acceleration when
+available" in Chrome's system settings. `public/scene/ground.webp` is the ground of the road
+from above, made with the shader in `lib/roadScene.js`: if the look of the ground changes
+there, the picture has to be made again.
 
 The drone pictures (`public/scene/drone*.webp`, `public/world/drone.webp`) are rendered from
 the Nautilus model in
