@@ -76,9 +76,9 @@ export default function AboutPage({ photos }) {
           <h2>{t('about.stackHeading')}</h2>
           <dl className="pairs">
             {site.about.stack.map((g) => (
-              <div key={g.group}>
-                <dt>{g.group}</dt>
-                <dd>{g.items.join(', ')}</dd>
+              <div key={g.group.en}>
+                <dt>{pickLocalized(g.group, locale)}</dt>
+                <dd>{pickLocalized(g.items, locale).join(locale === 'zh' ? '、' : ', ')}</dd>
               </div>
             ))}
           </dl>

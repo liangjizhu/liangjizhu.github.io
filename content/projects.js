@@ -16,8 +16,8 @@ const projects = [
     },
     summary: {
       en: 'Contributed to Vortex NTNU\u2019s simulation workflow: synthetic image capture, stereo + sonar data fusion investigations, and Stonefish-based scenarios.',
-      es: 'Colaboraci\u00F3n con el flujo de simulaci\u00F3n de Vortex NTNU: captura de im\u00E1genes sint\u00E9ticas, investigaci\u00F3n de fusi\u00F3n de c\u00E1mara est\u00E9reo y s\u00F3nar, y escenarios en Stonefish.',
-      zh: '\u53C2\u4E0E Vortex NTNU \u7684\u4EFF\u771F\u5DE5\u4F5C\u6D41\uFF1A\u91C7\u96C6\u5408\u6210\u56FE\u50CF\u6570\u636E\u3001\u7814\u7A76\u7ACB\u4F53\u76F8\u673A\u4E0E\u58F0\u7EB3\u6570\u636E\u878D\u5408\uFF0C\u4EE5\u53CA\u57FA\u4E8E Stonefish \u7684\u4EFF\u771F\u573A\u666F\u3002',
+      es: 'Colaboraci\u00F3n en el flujo de simulaci\u00F3n de Vortex NTNU: captura de im\u00E1genes sint\u00E9ticas, investigaci\u00F3n de fusi\u00F3n de c\u00E1mara est\u00E9reo y s\u00F3nar, y escenarios en Stonefish.',
+      zh: '\u53C2\u4E0E Vortex NTNU \u7684\u4EFF\u771F\u5DE5\u4F5C\u6D41\uFF1A\u91C7\u96C6\u5408\u6210\u56FE\u50CF\u6570\u636E\u3001\u7814\u7A76\u53CC\u76EE\u76F8\u673A\u4E0E\u58F0\u5450\u6570\u636E\u878D\u5408\uFF0C\u4EE5\u53CA\u57FA\u4E8E Stonefish \u7684\u4EFF\u771F\u573A\u666F\u3002',
     },
   },
   {

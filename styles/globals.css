@@ -587,7 +587,7 @@ main {
   position: relative;
   height: calc(100vh - var(--nav));
   height: calc(100svh - var(--nav));
-  min-height: 320px;
+  min-height: 250px;
   background: #a5d3cf;
   color: var(--ink);
   overflow: hidden;
@@ -1168,7 +1168,7 @@ main {
 }
 
 /* The arrows take the bottom of a phone, so the hint sits above them. */
-@media (hover: none) and (max-width: 640px) {
+@media (hover: none) and (max-width: 640px) and (min-height: 481px) {
   .world-foot {
     flex-wrap: nowrap;
   }
@@ -1261,6 +1261,49 @@ main {
     flex: 0 1 calc(100% - 316px);
     align-self: flex-start;
     margin: 0 0 0 316px;
+  }
+}
+
+/* There is one row for the buttons, and no more. */
+@media (max-height: 480px) and (max-width: 600px) {
+  .world-count {
+    display: none;
+  }
+}
+
+/* The lowest of those. */
+@media (max-height: 360px) {
+  .world-title {
+    top: 58px;
+    padding: 7px 12px 9px;
+  }
+
+  .world h1,
+  .world-city {
+    font-size: 23px;
+  }
+
+  .world .lead {
+    margin-top: 4px;
+    font-size: 14px;
+  }
+
+  .pads {
+    bottom: 10px;
+  }
+
+  .pad {
+    width: 52px;
+    height: 52px;
+  }
+
+  .world-foot {
+    top: 58px;
+    bottom: 10px;
+  }
+
+  .hint {
+    font-size: 13.5px;
   }
 }
 
