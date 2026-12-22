@@ -157,6 +157,15 @@ node cv/build.js
 
 The build stops with an error if a CV no longer fits on one page.
 
+## Without graphics acceleration
+
+Browsers without graphics acceleration get no WebGL. The road and the seabed are then drawn
+on a plain 2D canvas (`lib/roadPaint.js`, `lib/seabedPaint.js`), and a note on the page says how
+to turn acceleration on. To see this version, turn off "Use graphics acceleration when
+available" in Chrome's system settings. `public/scene/ground.webp` is the ground of the road
+from above, made with the shader in `lib/roadScene.js`: if the look of the ground changes
+there, the picture has to be made again.
+
 ## Deploying
 
 `.github/workflows/deploy.yml` builds and deploys to GitHub Pages on every push
@@ -166,13 +175,6 @@ at the root — no `basePath` needed.
 ## License
 
 Code is MIT-licensed. Personal content (text, photos, CV) is &copy; Liang Ji Zhu.
-
-Browsers without graphics acceleration get no WebGL. The road and the seabed are then drawn
-on a plain 2D canvas (`lib/roadPaint.js`, `lib/seabedPaint.js`), and a note on the page says how
-to turn acceleration on. To see this version, turn off "Use graphics acceleration when
-available" in Chrome's system settings. `public/scene/ground.webp` is the ground of the road
-from above, made with the shader in `lib/roadScene.js`: if the look of the ground changes
-there, the picture has to be made again.
 
 The drone pictures (`public/scene/drone*.webp`, `public/world/drone.webp`) are rendered from
 the Nautilus model in
