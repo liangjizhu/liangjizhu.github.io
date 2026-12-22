@@ -54,7 +54,7 @@ module.exports = {
           {
             title: 'Simulator Engineer',
             where: 'Vortex NTNU — Trondheim, Norway',
-            when: 'September 2025 – March 2026',
+            when: 'September 2025 – February 2026',
             bullets: [
               'Contributed to the simulation workflow of an underwater drone project with ROS2, C++, and Stonefish.',
               'Captured synthetic image data in the simulator to support experimentation and training tasks.',
@@ -62,10 +62,10 @@ module.exports = {
             ],
           },
           {
-            title: 'Volunteer (Vert)',
-            where: 'UKA, NTNU — Trondheim, Norway',
+            title: 'Volunteer Host (Vert)',
+            where: 'UKA Festival — Trondheim, Norway',
             when: 'September 2025 – November 2025',
-            bullets: ['Helped prepare venues and assemble barriers as part of the volunteer event crew.'],
+            bullets: ['Part of a large volunteer team running a concert at Norway’s largest cultural festival: prepared venues, set up fences and patrolled the grounds.'],
           },
           {
             title: 'Shop Assistant',
@@ -102,7 +102,7 @@ module.exports = {
       },
       {
         title: 'Extracurricular',
-        items: [{ title: 'Competitive Esports Player — Iberian Raiders', bullets: ['Achieved second place in league competition.'] }],
+        items: [{ title: 'Competitive Esports Player — Iberian Raiders', bullets: ['Second place in our division of a League of Legends tournament linked to NTNU’s esports community, Trondheim.'] }],
       },
     ],
   },
@@ -155,7 +155,7 @@ module.exports = {
           {
             title: 'Ingeniero de simulación',
             where: 'Vortex NTNU — Trondheim, Noruega',
-            when: 'Septiembre 2025 – Marzo 2026',
+            when: 'Septiembre 2025 – Febrero 2026',
             bullets: [
               'Participación en el flujo de simulación de un proyecto de dron submarino con ROS2, C++ y Stonefish.',
               'Captura de imágenes sintéticas en el simulador para apoyar tareas de experimentación y entrenamiento.',
@@ -163,10 +163,10 @@ module.exports = {
             ],
           },
           {
-            title: 'Voluntario (Vert)',
-            where: 'UKA, NTNU — Trondheim, Noruega',
+            title: 'Voluntario de organización (Vert)',
+            where: 'Festival UKA — Trondheim, Noruega',
             when: 'Septiembre 2025 – Noviembre 2025',
-            bullets: ['Colaboración en la preparación de recintos y en el montaje de vallas para eventos.'],
+            bullets: ['Parte de un equipo numeroso de voluntarios en un concierto del mayor festival cultural de Noruega: preparación de recintos, montaje de vallas y rondas de vigilancia.'],
           },
           {
             title: 'Dependiente',
@@ -203,7 +203,7 @@ module.exports = {
       },
       {
         title: 'Actividades extracurriculares',
-        items: [{ title: 'Jugador competitivo de esports — Iberian Raiders', bullets: ['Subcampeón en competición de liga.'] }],
+        items: [{ title: 'Jugador competitivo de esports — Iberian Raiders', bullets: ['Segundo puesto en nuestra división de un torneo de League of Legends vinculado a la comunidad de esports de la NTNU, Trondheim.'] }],
       },
     ],
   },
@@ -256,7 +256,7 @@ module.exports = {
           {
             title: '仿真工程师',
             where: 'Vortex NTNU — 挪威，特隆赫姆',
-            when: '2025 年 9 月 – 2026 年 3 月',
+            when: '2025 年 9 月 – 2026 年 2 月',
             bullets: [
               '使用 ROS2、C++ 和 Stonefish，参与水下无人机项目的仿真工作流程。',
               '在仿真环境中采集合成图像数据，用于支持实验与训练任务。',
@@ -265,9 +265,9 @@ module.exports = {
           },
           {
             title: '志愿者（Vert）',
-            where: 'UKA, NTNU — 挪威，特隆赫姆',
+            where: 'UKA 文化节 — 挪威，特隆赫姆',
             when: '2025 年 9 月 – 2025 年 11 月',
-            bullets: ['作为活动志愿团队成员，协助场地准备和围栏搭建工作。'],
+            bullets: ['在挪威最大的文化节上，与众多志愿者一起保障一场演唱会：布置场地、搭建围栏、现场巡逻。'],
           },
           {
             title: '店员',
@@ -304,7 +304,7 @@ module.exports = {
       },
       {
         title: '课外活动',
-        items: [{ title: '电竞选手 — Iberian Raiders', bullets: ['在联赛中获得第二名。'] }],
+        items: [{ title: '电竞选手 — Iberian Raiders', bullets: ['在特隆赫姆一项与 NTNU 电竞社群有关的《英雄联盟》比赛中，获得所在级别的第二名。'] }],
       },
     ],
   },

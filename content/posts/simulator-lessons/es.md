@@ -1,6 +1,6 @@
 ---
 title: "Tres cosas que me enseñó el simulador"
-excerpt: "Notas de seis meses simulando drones submarinos con ROS2, C++ y Stonefish."
+excerpt: "Notas de cinco meses simulando drones submarinos con ROS2, C++ y Stonefish."
 ---
 
 Me uní a Vortex NTNU en septiembre esperando escribir mucho C++. Lo hice. Pero las lecciones que me han quedado no son las que iba buscando.

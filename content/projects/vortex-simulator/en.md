@@ -2,7 +2,7 @@
 title: "Underwater drone simulation"
 lead: "Synthetic camera data and sensor fusion work for Vortex NTNU, a student team in Trondheim that builds autonomous underwater vehicles."
 role: "Simulator Engineer, Vortex NTNU"
-period: "September 2025 – March 2026"
+period: "September 2025 – February 2026"
 links:
   - label: "Vortex's simulator on GitHub"
     href: "https://github.com/vortexntnu/vortex-stonefish-sim"

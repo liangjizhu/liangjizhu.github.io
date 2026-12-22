@@ -123,7 +123,7 @@ export default function Home({ posts, writeups, jobs, photos }) {
               <img src="/portrait.webp" alt={home.portrait} loading="lazy" width="900" height="1350" />
               <div>
                 <p className="big">{t('hero.intro')}</p>
-                <Timeline limit={3} />
+                <Timeline limit={4} />
                 <p className="after">
                   <Link href="/about">{home.moreAbout}</Link>
                   <Link href="/cv">{home.readCv}</Link>

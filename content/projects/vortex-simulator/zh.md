@@ -2,7 +2,7 @@
 title: "水下无人机仿真"
 lead: "为 Vortex NTNU 采集合成图像数据并研究传感器融合。Vortex NTNU 是特隆赫姆的一支学生团队，研制自主水下航行器。"
 role: "仿真工程师，Vortex NTNU"
-period: "2025 年 9 月 – 2026 年 3 月"
+period: "2025 年 9 月 – 2026 年 2 月"
 links:
   - label: "Vortex 仿真器（GitHub）"
     href: "https://github.com/vortexntnu/vortex-stonefish-sim"
