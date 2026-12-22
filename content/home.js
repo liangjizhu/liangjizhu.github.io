@@ -5,7 +5,6 @@
 const home = {
   en: {
     lead: 'Computer science student working on how machines see when conditions turn bad: through falling snow and in dark water.',
-    seeWork: 'See the work',
     readCv: 'Read my CV',
     menu: 'Menu',
     close: 'Close',
@@ -80,7 +79,6 @@ const home = {
 
   es: {
     lead: 'Estudiante de Informática. Trabajo en cómo ven las máquinas cuando las condiciones empeoran: entre la nieve que cae y en aguas oscuras.',
-    seeWork: 'Ver proyectos',
     readCv: 'Leer mi CV',
     menu: 'Menú',
     close: 'Cerrar',
@@ -155,7 +153,6 @@ const home = {
 
   zh: {
     lead: '计算机专业学生，关注机器在恶劣条件下如何看清世界：在纷飞的大雪里，也在昏暗的水下。',
-    seeWork: '查看项目',
     readCv: '查看简历',
     menu: '菜单',
     close: '关闭',

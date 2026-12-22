@@ -126,6 +126,7 @@ export default function Home({ posts, writeups, jobs, photos }) {
                 <Timeline limit={3} />
                 <p className="after">
                   <Link href="/about">{home.moreAbout}</Link>
+                  <Link href="/cv">{home.readCv}</Link>
                 </p>
               </div>
             </div>

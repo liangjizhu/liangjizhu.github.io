@@ -84,6 +84,7 @@ export default function World({ posts, writeups, jobs, photos }) {
   const [moved, setMoved] = useState(false);
   const [count, setCount] = useState(0);
   const [all, setAll] = useState(0);
+  const [last, setLast] = useState(null); // the place that completed the set
   const [opened, setOpened] = useState(null);
   const [shot, setShot] = useState(null);
   const [lens, setLens] = useState(WIDEST);
@@ -100,6 +101,7 @@ export default function World({ posts, writeups, jobs, photos }) {
     if (!UNCOUNTED.test(id) && !found.current.has(id)) {
       found.current.add(id);
       setCount(found.current.size);
+      setLast(id);
       try {
         window.localStorage.setItem(STORE, JSON.stringify([...found.current]));
       } catch (_) {}
@@ -287,15 +289,15 @@ export default function World({ posts, writeups, jobs, photos }) {
           ))}
         </div>
         <p className="world-count" aria-live="polite">
-          {all > 0 && (count === all ? w.foundAll(all) : w.found(count, all))}
+          {all > 0 && w.found(count, all)}
         </p>
         {hasCamera && (
           <button type="button" className="tool" onClick={photo}>
             {w.photo}
           </button>
         )}
+        <p className="world-depth" ref={depth} aria-hidden="true" />
       </div>
-      <p className="world-depth" ref={depth} aria-hidden="true" />
 
       <button
         type="button"
@@ -321,6 +323,9 @@ export default function World({ posts, writeups, jobs, photos }) {
           <span className="for-mouse">{w.keys}</span>
           <span className="for-touch">{w.touch}</span>
         </p>
+        <Link href="/cv" className="plain to-cv">
+          {home.readCv}
+        </Link>
         <a href="#work" className="plain">
           {w.plain}
         </a>
@@ -349,6 +354,7 @@ export default function World({ posts, writeups, jobs, photos }) {
             {panel.text.map((p) => (
               <p key={p}>{p}</p>
             ))}
+            {count === all && opened === last && <p className="card-thanks">{w.foundAll(all)}</p>}
             {panel.facts && <Facts list={panel.facts} />}
             {panel.gear && (
               <Gear list={panel.gear} words={w} lens={lens} onLens={setLens} flash={flash} onFlash={setFlash} />
