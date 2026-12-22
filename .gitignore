@@ -10,6 +10,9 @@
 /.next/
 /out/
 
+# made from photos/ by scripts/build-photos.mjs
+/public/photos/
+
 # production
 /build
 

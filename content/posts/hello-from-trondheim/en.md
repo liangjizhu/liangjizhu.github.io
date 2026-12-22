@@ -17,7 +17,7 @@ A blog fits the gaps. I want a place to:
 
 ## What I expect to write about
 
-- **Robotics simulation.** I work with [Vortex NTNU](https://www.vortexntnu.no/) on an underwater-drone project. ROS2, C++, Stonefish, and the constant surprise of sensors that do not behave like their datasheet.
+- **Robotics simulation.** Until March I worked with [Vortex NTNU](https://www.vortexntnu.no/) on an underwater-drone project. ROS2, C++, Stonefish, and the constant surprise of sensors that do not behave like their datasheet.
 - **Systems and algorithms.** Short notes from coursework, from `gdb` sessions, from the moments when a data structure finally clicks.
 - **Living in three languages.** Notes on switching between Chinese, Spanish and English — what changes when the language changes.
 

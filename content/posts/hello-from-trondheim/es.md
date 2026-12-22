@@ -17,7 +17,7 @@ Un blog rellena esos huecos. Quiero un sitio en el que:
 
 ## De qué espero escribir
 
-- **Simulación robótica.** Colaboro con [Vortex NTNU](https://www.vortexntnu.no/) en un proyecto de dron submarino. ROS2, C++, Stonefish y la sorpresa constante de sensores que no se comportan como su hoja de datos.
+- **Simulación robótica.** Hasta marzo colaboré con [Vortex NTNU](https://www.vortexntnu.no/) en un proyecto de dron submarino. ROS2, C++, Stonefish y la sorpresa constante de sensores que no se comportan como su hoja de datos.
 - **Sistemas y algoritmos.** Notas breves de asignaturas, de sesiones con `gdb`, de ese momento en que una estructura de datos por fin encaja.
 - **Vivir en tres idiomas.** Apuntes sobre pasar del chino al español y al inglés — lo que cambia cuando cambia el idioma.
 

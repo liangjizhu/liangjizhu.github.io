@@ -3,11 +3,13 @@
   "version": "2.0.0",
   "description": "Liang Ji Zhu — trilingual personal blog",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "npm run build:photos && next dev",
+    "build": "npm run build:photos && next build",
     "start": "next start",
     "lint": "next lint",
-    "export": "rm -rf .next out && next build"
+    "export": "rm -rf .next out && npm run build",
+    "photos": "node scripts/clean-photos.mjs",
+    "build:photos": "node scripts/build-photos.mjs"
   },
   "repository": {
     "type": "git",
@@ -27,22 +29,18 @@
   },
   "homepage": "https://liangjizhu.github.io",
   "dependencies": {
-    "@heroicons/react": "2.0.18",
-    "framer-motion": "10.18.0",
+    "@fontsource-variable/besley": "^5.3.1",
+    "@fontsource-variable/schibsted-grotesk": "^5.3.1",
     "gray-matter": "4.0.3",
-    "leaflet": "^1.9.4",
     "next": "13.5.11",
     "react": "18.2.0",
     "react-dom": "18.2.0",
-    "react-icons": "4.12.0",
-    "react-leaflet": "^4.2.1",
     "react-markdown": "9.0.1",
     "rehype-raw": "7.0.0",
     "remark-gfm": "4.0.0"
   },
   "devDependencies": {
-    "autoprefixer": "10.4.14",
-    "postcss": "8.4.23",
-    "tailwindcss": "3.3.0"
+    "exif-reader": "^2.0.3",
+    "sharp": "^0.34.5"
   }
 }

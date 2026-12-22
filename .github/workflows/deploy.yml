@@ -36,6 +36,14 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      # Only new photos have to be resized
+      - name: Keep resized photos
+        uses: actions/cache@v4
+        with:
+          path: public/photos
+          key: photos-${{ hashFiles('photos/**', 'scripts/build-photos.mjs') }}
+          restore-keys: photos-
+
       - name: Build and Export
         run: npm run export
 

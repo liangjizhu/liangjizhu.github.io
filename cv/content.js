@@ -96,7 +96,7 @@ module.exports = {
       {
         title: 'Education',
         items: [
-          { title: 'Bachelor in Computer Science and Engineering', where: 'University of Carlos III de Madrid', note: 'Student · Erasmus exchange at NTNU, Norway, 2025/2026' },
+          { title: 'Bachelor in Computer Science and Engineering', where: 'Universidad Carlos III de Madrid', note: 'Student · Erasmus exchange at NTNU, Norway, 2025/2026' },
           { title: 'Science and Technology Baccalaureate', where: 'Colegio Villa de Móstoles', note: 'Class of 2020 · Final grade: 9.60' },
         ],
       },
@@ -212,7 +212,7 @@ module.exports = {
     file: 'cv2026_zh.pdf',
     lang: 'zh-CN',
     name: '朱良继',
-    role: '信息工程学生',
+    role: '计算机专业学生',
     place: '马德里，西班牙',
     contact,
     headings: { contact: '联系方式', skills: '技能', languages: '语言', interests: '兴趣方向' },
@@ -237,7 +237,7 @@ module.exports = {
     sections: [
       {
         title: '个人简介',
-        text: '信息工程专业学生，具备扎实的软件开发、数据结构和网络安全基础。近期在一个已投入生产的欧盟海关软件平台实习，此前在挪威 Erasmus 交换期间使用 ROS2、C++ 和 Stonefish 参与机器人仿真。对构建高效、可靠的软件系统充满兴趣。',
+        text: '计算机专业学生，具备扎实的软件开发、数据结构和网络安全基础。近期在一个已投入生产的欧盟海关软件平台实习，此前在挪威 Erasmus 交换期间使用 ROS2、C++ 和 Stonefish 参与机器人仿真。对构建高效、可靠的软件系统充满兴趣。',
       },
       {
         title: '经历',
@@ -298,7 +298,7 @@ module.exports = {
       {
         title: '教育背景',
         items: [
-          { title: '信息科学与工程学士', where: '马德里卡洛斯三世大学', note: '在读 · 2025/2026 学年赴挪威 NTNU 进行 Erasmus 交换' },
+          { title: '计算机科学与工程学士', where: '马德里卡洛斯三世大学', note: '在读 · 2025/2026 学年赴挪威 NTNU 进行 Erasmus 交换' },
           { title: '科学与技术高中毕业', where: 'Colegio Villa de Móstoles', note: '2020 届 · 最终成绩：9.60' },
         ],
       },

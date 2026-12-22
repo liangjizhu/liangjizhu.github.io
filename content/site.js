@@ -29,18 +29,18 @@ const site = {
   about: {
     story: {
       en: [
-        "I grew up in Madrid and study Computer Science at UC3M. I spent 2025\u20132026 on an Erasmus year at NTNU in Trondheim, Norway, and in autumn 2026 I was a software engineering intern at Omnesia Technologies, which builds software for EU customs.",
+        "I was raised in Wenxi, a town on a river in China, until I was seven. Then I moved to Spain. I grew up in Madrid and study Computer Science at UC3M. I spent 2025\u20132026 on an Erasmus year at NTNU in Trondheim, Norway, and in autumn 2026 I was a software engineering intern at Omnesia Technologies, which builds software for EU customs.",
         "I care about software that is reliable, readable, and honest about what it does. I like systems you can reason about, code you can re-read six months later, and teammates you can ship with.",
         "In Trondheim I contributed to Vortex NTNU\u2019s underwater-robot simulation stack. Outside of coursework I work through distributed-systems and compilers material on the side and play esports competitively with Iberian Raiders.",
       ],
       es: [
-        "Crec\u00ED en Madrid y estudio Ingenier\u00EDa Inform\u00E1tica en la UC3M. Pas\u00E9 el curso 2025\u20132026 de Erasmus en la NTNU, en Trondheim (Noruega), y en oto\u00F1o de 2026 hice pr\u00E1cticas de ingenier\u00EDa de software en Omnesia Technologies, que desarrolla software para las aduanas de la UE.",
+        "Me crie en Wenxi, un pueblo de China junto a un r\u00EDo, hasta los siete a\u00F1os. Despu\u00E9s me mud\u00E9 a Espa\u00F1a. Crec\u00ED en Madrid y estudio Ingenier\u00EDa Inform\u00E1tica en la UC3M. Pas\u00E9 el curso 2025\u20132026 de Erasmus en la NTNU, en Trondheim (Noruega), y en oto\u00F1o de 2026 hice pr\u00E1cticas de ingenier\u00EDa de software en Omnesia Technologies, que desarrolla software para las aduanas de la UE.",
         "Me importa el software fiable, legible y honesto con lo que hace. Me gustan los sistemas sobre los que se puede razonar, el c\u00F3digo que se entiende medio a\u00F1o despu\u00E9s y los equipos con los que se puede entregar de verdad.",
         "En Trondheim colabor\u00E9 con Vortex NTNU en su pila de simulaci\u00F3n de robots submarinos. Fuera de las asignaturas repaso sistemas distribuidos y compiladores por mi cuenta y compito en esports con Iberian Raiders.",
       ],
       zh: [
-        "\u6211\u5728\u9A6C\u5FB7\u91CC\u957F\u5927\uFF0C\u5728\u5361\u6D1B\u65AF\u4E09\u4E16\u5927\u5B66\uFF08UC3M\uFF09\u4E3B\u4FEE\u8BA1\u7B97\u673A\u4E13\u4E1A\uFF0C2025\u20132026 \u5B66\u5E74\u5728\u632A\u5A01\u79D1\u6280\u5927\u5B66\uFF08NTNU\uFF09\u4EA4\u6362\u5B66\u4E60\uFF0C2026 \u5E74\u79CB\u5B63\u5728\u5F00\u53D1\u6B27\u76DF\u6D77\u5173\u8F6F\u4EF6\u7684 Omnesia Technologies \u62C5\u4EFB\u8F6F\u4EF6\u5DE5\u7A0B\u5B9E\u4E60\u751F\u3002",
-        "\u6211\u5728\u610F\u4EE3\u7801\u662F\u5426\u53EF\u9760\u3001\u6613\u8BFB\u3001\u8D28\u671F\u8BDA\u5B9E\u3002\u6211\u559C\u6B22\u53EF\u4EE5\u63A8\u5BFC\u7684\u7CFB\u7EDF\uFF0C\u559C\u6B22\u534A\u5E74\u540E\u91CD\u8BFB\u4ECD\u80FD\u770B\u61C2\u7684\u4EE3\u7801\uFF0C\u559C\u6B22\u80FD\u4E00\u8D77\u4EA4\u4ED8\u7684\u961F\u53CB\u3002",
+        "\u4E03\u5C81\u4EE5\u524D\u6211\u4F4F\u5728\u4E2D\u56FD\u6E29\u6EAA\uFF0C\u4E00\u5EA7\u6C5F\u8FB9\u7684\u5C0F\u9547\uFF0C\u540E\u6765\u642C\u5230\u897F\u73ED\u7259\u3002\u6211\u5728\u9A6C\u5FB7\u91CC\u957F\u5927\uFF0C\u5728\u5361\u6D1B\u65AF\u4E09\u4E16\u5927\u5B66\uFF08UC3M\uFF09\u4E3B\u4FEE\u8BA1\u7B97\u673A\u4E13\u4E1A\uFF0C2025\u20132026 \u5B66\u5E74\u5728\u632A\u5A01\u79D1\u6280\u5927\u5B66\uFF08NTNU\uFF09\u4EA4\u6362\u5B66\u4E60\uFF0C2026 \u5E74\u79CB\u5B63\u5728\u5F00\u53D1\u6B27\u76DF\u6D77\u5173\u8F6F\u4EF6\u7684 Omnesia Technologies \u62C5\u4EFB\u8F6F\u4EF6\u5DE5\u7A0B\u5B9E\u4E60\u751F\u3002",
+        "\u6211\u5728\u610F\u8F6F\u4EF6\u662F\u5426\u53EF\u9760\u3001\u6613\u8BFB\uFF0C\u662F\u5426\u5982\u5B9E\u8BF4\u660E\u81EA\u5DF1\u505A\u4E86\u4EC0\u4E48\u3002\u6211\u559C\u6B22\u53EF\u4EE5\u63A8\u5BFC\u7684\u7CFB\u7EDF\uFF0C\u559C\u6B22\u534A\u5E74\u540E\u91CD\u8BFB\u4ECD\u80FD\u770B\u61C2\u7684\u4EE3\u7801\uFF0C\u559C\u6B22\u80FD\u4E00\u8D77\u4EA4\u4ED8\u7684\u961F\u53CB\u3002",
         "\u5728\u7279\u9686\u8D6B\u59C6\u671F\u95F4\uFF0C\u6211\u53C2\u4E0E\u4E86 Vortex NTNU \u7684\u6C34\u4E0B\u673A\u5668\u4EBA\u4EFF\u771F\u6846\u67B6\u5F00\u53D1\u3002\u8BFE\u7A0B\u4E4B\u5916\uFF0C\u6211\u81EA\u5B66\u5206\u5E03\u5F0F\u7CFB\u7EDF\u548C\u7F16\u8BD1\u539F\u7406\uFF0C\u5E76\u4F5C\u4E3A Iberian Raiders \u7684\u9009\u624B\u53C2\u52A0\u7535\u7ADE\u8054\u8D5B\u3002",
       ],
     },
@@ -62,15 +62,22 @@ const site = {
         { title: '\u53EF\u9760\u6BD4\u806A\u660E\u91CD\u8981', text: '\u6BD4\u8D77\u5728\u51CC\u6668\u4E09\u70B9\u8BA9\u4EBA\u5403\u60CA\u7684\u7CBE\u5999\u65B9\u6848\uFF0C\u6211\u5B81\u613F\u4EA4\u4ED8\u4E00\u4E2A\u7B80\u5355\u3001\u7A33\u5B9A\u7684\u65B9\u6848\u3002' },
         { title: '\u4E3A\u672A\u6765\u7684\u81EA\u5DF1\u5199\u6E05\u695A', text: '\u4EE3\u7801\u3001\u63D0\u4EA4\u4FE1\u606F\u4E0E\u6587\u6863\u90FD\u5E94\u8BE5\u8BA9\u534A\u5E74\u540E\u7684\u81EA\u5DF1\u80FD\u770B\u61C2\u3002' },
         { title: '\u63D0\u95EE\u66F4\u597D\u7684\u95EE\u9898', text: '\u8C03\u8BD5\u3001\u7814\u7A76\u4E0E\u4EA4\u6362\u751F\u6D3B\u5956\u52B1\u7684\u662F\u540C\u4E00\u79CD\u80FD\u529B\uFF1A\u5C06\u95EE\u9898\u95EE\u5F97\u66F4\u51C6\u3002' },
-        { title: '\u4E3A\u56E2\u961F\u5145\u5F53\u6267\u884C\u8005', text: '\u5728 UKA \u505A\u5FD7\u613F\u8005\uFF0C\u5728 Iberian Raiders \u6253\u6BD4\u8D5B\uFF0C\u6559\u6211\u7684\u662F\u540C\u4E00\u4EF6\u4E8B\uFF1A\u53EF\u9760\u662F\u590D\u5229\u7684\u3002' },
+        { title: '\u56E2\u961F\u9700\u8981\u65F6\uFF0C\u6211\u90FD\u5728', text: '\u5728 UKA \u505A\u5FD7\u613F\u8005\uFF0C\u5728 Iberian Raiders \u6253\u6BD4\u8D5B\uFF0C\u6559\u6211\u7684\u662F\u540C\u4E00\u4EF6\u4E8B\uFF1A\u53EF\u9760\u662F\u590D\u5229\u7684\u3002' },
       ],
     },
 
     stack: [
-      { group: 'Languages', items: ['C++', 'Python', 'C', 'JavaScript', 'Bash'] },
-      { group: 'Robotics', items: ['ROS2', 'Stonefish', 'OpenCV'] },
-      { group: 'Systems', items: ['Linux', 'Git', 'Docker', 'gdb'] },
-      { group: 'Areas', items: ['Algorithms', 'Distributed systems', 'Simulation', 'Computer vision'] },
+      { group: { en: 'Languages', es: 'Lenguajes', zh: '\u7F16\u7A0B\u8BED\u8A00' }, items: { en: ['C++', 'Python', 'C', 'JavaScript', 'Bash'] } },
+      { group: { en: 'Robotics', es: 'Rob\u00F3tica', zh: '\u673A\u5668\u4EBA' }, items: { en: ['ROS2', 'Stonefish', 'OpenCV'] } },
+      { group: { en: 'Systems', es: 'Sistemas', zh: '\u7CFB\u7EDF\u5DE5\u5177' }, items: { en: ['Linux', 'Git', 'Docker', 'gdb'] } },
+      {
+        group: { en: 'Areas', es: '\u00C1reas', zh: '\u65B9\u5411' },
+        items: {
+          en: ['Algorithms', 'Distributed systems', 'Simulation', 'Computer vision'],
+          es: ['Algoritmos', 'Sistemas distribuidos', 'Simulaci\u00F3n', 'Visi\u00F3n por computador'],
+          zh: ['\u7B97\u6CD5', '\u5206\u5E03\u5F0F\u7CFB\u7EDF', '\u4EFF\u771F', '\u8BA1\u7B97\u673A\u89C6\u89C9'],
+        },
+      },
     ],
 
     languages: [
@@ -104,7 +111,7 @@ const site = {
         titleEs: 'Grado en Inform\u00E1tica \u00B7 UC3M',
         titleZh: '\u8BA1\u7B97\u673A\u5B66\u58EB \u00B7 UC3M',
         textEn: 'Bachelor in Computer Science and Engineering. Also worked part-time as a shop assistant while studying.',
-        textEs: 'Grado en Ingenier\u00EDa Inform\u00E1tica. En paralelo trabaj\u00E9 como dependiente para compaginar con los estudios.',
+        textEs: 'Grado en Ingenier\u00EDa Inform\u00E1tica. Lo compagin\u00E9 con un trabajo a tiempo parcial como dependiente.',
         textZh: '\u8BA1\u7B97\u673A\u4E0E\u5DE5\u7A0B\u5B66\u58EB\u3002\u5728\u6B64\u671F\u95F4\u4EA6\u4EE5\u5E97\u5458\u8EAB\u4EFD\u517C\u804C\u3002',
       },
       {
